@@ -1,0 +1,1441 @@
+pick,round,team,strategy,player,position,points,matchup
+1,1,1,Greedy,Bruno Fernandes,MID,243.6,1
+2,1,2,Lookahead,Erling Haaland,FWD,224.7,1
+3,1,3,Supply-demand,Bukayo Saka,MID,204.1,1
+4,1,4,Exact DP,Gabriel Magalhães,DEF,182.8,1
+5,2,4,Exact DP,João Pedro,FWD,169.4,1
+6,2,3,Supply-demand,Virgil van Dijk,DEF,172.6,1
+7,2,2,Lookahead,Bryan Mbeumo,MID,184.6,1
+8,2,1,Greedy,Iliman Ndiaye,MID,178.5,1
+9,3,1,Greedy,Morgan Gibbs-White,MID,173.3,1
+10,3,2,Lookahead,Nico O'Reilly,DEF,169.7,1
+11,3,3,Supply-demand,Enzo Fernández,MID,171.7,1
+12,3,4,Exact DP,Igor Thiago,FWD,162.3,1
+13,4,4,Exact DP,Ollie Watkins,FWD,152.7,1
+14,4,3,Supply-demand,Cole Palmer,MID,170.2,1
+15,4,2,Lookahead,Malick Thiaw,DEF,160.5,1
+16,4,1,Greedy,Dominik Szoboszlai,MID,170,1
+17,5,1,Greedy,Florian Wirtz,MID,165,1
+18,5,2,Lookahead,Dominic Calvert-Lewin,FWD,150.6,1
+19,5,3,Supply-demand,Marcus Tavernier,MID,163.6,1
+20,5,4,Exact DP,Mats Wieffer,DEF,151.9,1
+21,6,4,Exact DP,Jan Paul van Hecke,DEF,149.4,1
+22,6,3,Supply-demand,Jérémy Doku,MID,161.8,1
+23,6,2,Lookahead,Kai Havertz,FWD,146.2,1
+24,6,1,Greedy,Ian Maatsen,DEF,146.9,1
+25,7,1,Greedy,Marc Guéhi,DEF,146.8,1
+26,7,2,Lookahead,David Raya,GKP,144,1
+27,7,3,Supply-demand,James Tarkowski,DEF,141.4,1
+28,7,4,Exact DP,Milos Kerkez,DEF,140.9,1
+29,8,4,Exact DP,Pedro Porro,DEF,140.4,1
+30,8,3,Supply-demand,Alisson Becker,GKP,141.8,1
+31,8,2,Lookahead,Declan Rice,MID,158.1,1
+32,8,1,Greedy,Gianluigi Donnarumma,GKP,135.1,1
+33,9,1,Greedy,Adrien Truffert,DEF,134.8,1
+34,9,2,Lookahead,Senne Lammens,GKP,134,1
+35,9,3,Supply-demand,Robert Sánchez,GKP,129.2,1
+36,9,4,Exact DP,Caoimhín Kelleher,GKP,129,1
+37,10,4,Exact DP,Dango Ouattara,MID,156.4,1
+38,10,3,Supply-demand,Alexander Isak,FWD,131.7,1
+39,10,2,Lookahead,Antoine Semenyo,MID,155.7,1
+40,10,1,Greedy,Jaydee Canvot,DEF,133.4,1
+41,11,1,Greedy,Matheus Nunes,DEF,133.3,1
+42,11,2,Lookahead,Enzo Le Fée,MID,155.6,1
+43,11,3,Supply-demand,Riccardo Calafiori,DEF,132.7,1
+44,11,4,Exact DP,Kevin Schade,MID,155.5,1
+45,12,4,Exact DP,Emiliano Buendía,MID,152.6,1
+46,12,3,Supply-demand,William Osula,FWD,125.9,1
+47,12,2,Lookahead,Neco Williams,DEF,132.2,1
+48,12,1,Greedy,Antonín Kinsky,GKP,127.8,1
+49,13,1,Greedy,Thierno Barry,FWD,114.8,1
+50,13,2,Lookahead,Nathan Collins,DEF,132,1
+51,13,3,Supply-demand,Chris Richards,DEF,129.5,1
+52,13,4,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,1
+53,14,4,Exact DP,Rayan,MID,150.8,1
+54,14,3,Supply-demand,Josko Gvardiol,DEF,128.7,1
+55,14,2,Lookahead,Jurriën Timber,DEF,123,1
+56,14,1,Greedy,Nick Woltemade,FWD,113.9,1
+57,15,1,Greedy,Brian Brobbey,FWD,112,1
+58,15,2,Lookahead,Jack Hinshelwood,MID,149.5,1
+59,15,3,Supply-demand,Georginio Rutter,FWD,111.8,1
+60,15,4,Exact DP,Bart Verbruggen,GKP,127.4,1
+1,1,1,Greedy,Bruno Fernandes,MID,243.6,2
+2,1,2,Lookahead,Erling Haaland,FWD,224.7,2
+3,1,3,Exact DP,João Pedro,FWD,169.4,2
+4,1,4,Supply-demand,David Raya,GKP,144,2
+5,2,4,Supply-demand,Bukayo Saka,MID,204.1,2
+6,2,3,Exact DP,Gabriel Magalhães,DEF,182.8,2
+7,2,2,Lookahead,Bryan Mbeumo,MID,184.6,2
+8,2,1,Greedy,Iliman Ndiaye,MID,178.5,2
+9,3,1,Greedy,Morgan Gibbs-White,MID,173.3,2
+10,3,2,Lookahead,Virgil van Dijk,DEF,172.6,2
+11,3,3,Exact DP,Igor Thiago,FWD,162.3,2
+12,3,4,Supply-demand,Nico O'Reilly,DEF,169.7,2
+13,4,4,Supply-demand,Enzo Fernández,MID,171.7,2
+14,4,3,Exact DP,Ollie Watkins,FWD,152.7,2
+15,4,2,Lookahead,Cole Palmer,MID,170.2,2
+16,4,1,Greedy,Dominik Szoboszlai,MID,170,2
+17,5,1,Greedy,Florian Wirtz,MID,165,2
+18,5,2,Lookahead,Dominic Calvert-Lewin,FWD,150.6,2
+19,5,3,Exact DP,Malick Thiaw,DEF,160.5,2
+20,5,4,Supply-demand,Mats Wieffer,DEF,151.9,2
+21,6,4,Supply-demand,Marcus Tavernier,MID,163.6,2
+22,6,3,Exact DP,Jan Paul van Hecke,DEF,149.4,2
+23,6,2,Lookahead,Kai Havertz,FWD,146.2,2
+24,6,1,Greedy,Ian Maatsen,DEF,146.9,2
+25,7,1,Greedy,Marc Guéhi,DEF,146.8,2
+26,7,2,Lookahead,James Tarkowski,DEF,141.4,2
+27,7,3,Exact DP,Alisson Becker,GKP,141.8,2
+28,7,4,Supply-demand,Milos Kerkez,DEF,140.9,2
+29,8,4,Supply-demand,Jérémy Doku,MID,161.8,2
+30,8,3,Exact DP,Pedro Porro,DEF,140.4,2
+31,8,2,Lookahead,Adrien Truffert,DEF,134.8,2
+32,8,1,Greedy,Gianluigi Donnarumma,GKP,135.1,2
+33,9,1,Greedy,Senne Lammens,GKP,134,2
+34,9,2,Lookahead,Jaydee Canvot,DEF,133.4,2
+35,9,3,Exact DP,Declan Rice,MID,158.1,2
+36,9,4,Supply-demand,Matheus Nunes,DEF,133.3,2
+37,10,4,Supply-demand,Alexander Isak,FWD,131.7,2
+38,10,3,Exact DP,Dango Ouattara,MID,156.4,2
+39,10,2,Lookahead,Riccardo Calafiori,DEF,132.7,2
+40,10,1,Greedy,Neco Williams,DEF,132.2,2
+41,11,1,Greedy,Nathan Collins,DEF,132,2
+42,11,2,Lookahead,Antoine Semenyo,MID,155.7,2
+43,11,3,Exact DP,Enzo Le Fée,MID,155.6,2
+44,11,4,Supply-demand,Kevin Schade,MID,155.5,2
+45,12,4,Supply-demand,William Osula,FWD,125.9,2
+46,12,3,Exact DP,Emiliano Buendía,MID,152.6,2
+47,12,2,Lookahead,Kiernan Dewsbury-Hall,MID,152.4,2
+48,12,1,Greedy,Chris Richards,DEF,129.5,2
+49,13,1,Greedy,Thierno Barry,FWD,114.8,2
+50,13,2,Lookahead,Robert Sánchez,GKP,129.2,2
+51,13,3,Exact DP,Josko Gvardiol,DEF,128.7,2
+52,13,4,Supply-demand,Caoimhín Kelleher,GKP,129,2
+53,14,4,Supply-demand,Nick Woltemade,FWD,113.9,2
+54,14,3,Exact DP,Rayan,MID,150.8,2
+55,14,2,Lookahead,Antonín Kinsky,GKP,127.8,2
+56,14,1,Greedy,Brian Brobbey,FWD,112,2
+57,15,1,Greedy,Georginio Rutter,FWD,111.8,2
+58,15,2,Lookahead,Jack Hinshelwood,MID,149.5,2
+59,15,3,Exact DP,Bart Verbruggen,GKP,127.4,2
+60,15,4,Supply-demand,Jurriën Timber,DEF,123,2
+1,1,1,Greedy,Bruno Fernandes,MID,243.6,3
+2,1,2,Supply-demand,Erling Haaland,FWD,224.7,3
+3,1,3,Lookahead,Bukayo Saka,MID,204.1,3
+4,1,4,Exact DP,Gabriel Magalhães,DEF,182.8,3
+5,2,4,Exact DP,João Pedro,FWD,169.4,3
+6,2,3,Lookahead,Bryan Mbeumo,MID,184.6,3
+7,2,2,Supply-demand,Virgil van Dijk,DEF,172.6,3
+8,2,1,Greedy,Iliman Ndiaye,MID,178.5,3
+9,3,1,Greedy,Morgan Gibbs-White,MID,173.3,3
+10,3,2,Supply-demand,Nico O'Reilly,DEF,169.7,3
+11,3,3,Lookahead,Igor Thiago,FWD,162.3,3
+12,3,4,Exact DP,Ollie Watkins,FWD,152.7,3
+13,4,4,Exact DP,Dominic Calvert-Lewin,FWD,150.6,3
+14,4,3,Lookahead,Enzo Fernández,MID,171.7,3
+15,4,2,Supply-demand,Cole Palmer,MID,170.2,3
+16,4,1,Greedy,Dominik Szoboszlai,MID,170,3
+17,5,1,Greedy,Florian Wirtz,MID,165,3
+18,5,2,Supply-demand,Malick Thiaw,DEF,160.5,3
+19,5,3,Lookahead,Kai Havertz,FWD,146.2,3
+20,5,4,Exact DP,Mats Wieffer,DEF,151.9,3
+21,6,4,Exact DP,Jan Paul van Hecke,DEF,149.4,3
+22,6,3,Lookahead,David Raya,GKP,144,3
+23,6,2,Supply-demand,Alisson Becker,GKP,141.8,3
+24,6,1,Greedy,Ian Maatsen,DEF,146.9,3
+25,7,1,Greedy,Marc Guéhi,DEF,146.8,3
+26,7,2,Supply-demand,Marcus Tavernier,MID,163.6,3
+27,7,3,Lookahead,James Tarkowski,DEF,141.4,3
+28,7,4,Exact DP,Gianluigi Donnarumma,GKP,135.1,3
+29,8,4,Exact DP,Milos Kerkez,DEF,140.9,3
+30,8,3,Lookahead,Alexander Isak,FWD,131.7,3
+31,8,2,Supply-demand,Pedro Porro,DEF,140.4,3
+32,8,1,Greedy,Adrien Truffert,DEF,134.8,3
+33,9,1,Greedy,Senne Lammens,GKP,134,3
+34,9,2,Supply-demand,Jérémy Doku,MID,161.8,3
+35,9,3,Lookahead,Declan Rice,MID,158.1,3
+36,9,4,Exact DP,Jaydee Canvot,DEF,133.4,3
+37,10,4,Exact DP,Dango Ouattara,MID,156.4,3
+38,10,3,Lookahead,Matheus Nunes,DEF,133.3,3
+39,10,2,Supply-demand,Riccardo Calafiori,DEF,132.7,3
+40,10,1,Greedy,Neco Williams,DEF,132.2,3
+41,11,1,Greedy,Nathan Collins,DEF,132,3
+42,11,2,Supply-demand,Antoine Semenyo,MID,155.7,3
+43,11,3,Lookahead,Enzo Le Fée,MID,155.6,3
+44,11,4,Exact DP,Robert Sánchez,GKP,129.2,3
+45,12,4,Exact DP,Kevin Schade,MID,155.5,3
+46,12,3,Lookahead,Caoimhín Kelleher,GKP,129,3
+47,12,2,Supply-demand,William Osula,FWD,125.9,3
+48,12,1,Greedy,Antonín Kinsky,GKP,127.8,3
+49,13,1,Greedy,Thierno Barry,FWD,114.8,3
+50,13,2,Supply-demand,Emiliano Buendía,MID,152.6,3
+51,13,3,Lookahead,Chris Richards,DEF,129.5,3
+52,13,4,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,3
+53,14,4,Exact DP,Rayan,MID,150.8,3
+54,14,3,Lookahead,Josko Gvardiol,DEF,128.7,3
+55,14,2,Supply-demand,Nick Woltemade,FWD,113.9,3
+56,14,1,Greedy,Brian Brobbey,FWD,112,3
+57,15,1,Greedy,Georginio Rutter,FWD,111.8,3
+58,15,2,Supply-demand,Bart Verbruggen,GKP,127.4,3
+59,15,3,Lookahead,Jurriën Timber,DEF,123,3
+60,15,4,Exact DP,Jack Hinshelwood,MID,149.5,3
+1,1,1,Greedy,Bruno Fernandes,MID,243.6,4
+2,1,2,Supply-demand,Erling Haaland,FWD,224.7,4
+3,1,3,Exact DP,João Pedro,FWD,169.4,4
+4,1,4,Lookahead,Gabriel Magalhães,DEF,182.8,4
+5,2,4,Lookahead,Bukayo Saka,MID,204.1,4
+6,2,3,Exact DP,Igor Thiago,FWD,162.3,4
+7,2,2,Supply-demand,David Raya,GKP,144,4
+8,2,1,Greedy,Bryan Mbeumo,MID,184.6,4
+9,3,1,Greedy,Iliman Ndiaye,MID,178.5,4
+10,3,2,Supply-demand,Virgil van Dijk,DEF,172.6,4
+11,3,3,Exact DP,Nico O'Reilly,DEF,169.7,4
+12,3,4,Lookahead,Morgan Gibbs-White,MID,173.3,4
+13,4,4,Lookahead,Ollie Watkins,FWD,152.7,4
+14,4,3,Exact DP,Dominic Calvert-Lewin,FWD,150.6,4
+15,4,2,Supply-demand,Enzo Fernández,MID,171.7,4
+16,4,1,Greedy,Cole Palmer,MID,170.2,4
+17,5,1,Greedy,Dominik Szoboszlai,MID,170,4
+18,5,2,Supply-demand,Malick Thiaw,DEF,160.5,4
+19,5,3,Exact DP,Mats Wieffer,DEF,151.9,4
+20,5,4,Lookahead,Kai Havertz,FWD,146.2,4
+21,6,4,Lookahead,Alexander Isak,FWD,131.7,4
+22,6,3,Exact DP,Jan Paul van Hecke,DEF,149.4,4
+23,6,2,Supply-demand,Alisson Becker,GKP,141.8,4
+24,6,1,Greedy,Ian Maatsen,DEF,146.9,4
+25,7,1,Greedy,Marc Guéhi,DEF,146.8,4
+26,7,2,Supply-demand,Florian Wirtz,MID,165,4
+27,7,3,Exact DP,James Tarkowski,DEF,141.4,4
+28,7,4,Lookahead,Milos Kerkez,DEF,140.9,4
+29,8,4,Lookahead,Marcus Tavernier,MID,163.6,4
+30,8,3,Exact DP,Jérémy Doku,MID,161.8,4
+31,8,2,Supply-demand,Pedro Porro,DEF,140.4,4
+32,8,1,Greedy,Gianluigi Donnarumma,GKP,135.1,4
+33,9,1,Greedy,Adrien Truffert,DEF,134.8,4
+34,9,2,Supply-demand,Declan Rice,MID,158.1,4
+35,9,3,Exact DP,Jaydee Canvot,DEF,133.4,4
+36,9,4,Lookahead,Dango Ouattara,MID,156.4,4
+37,10,4,Lookahead,Antoine Semenyo,MID,155.7,4
+38,10,3,Exact DP,Senne Lammens,GKP,134,4
+39,10,2,Supply-demand,Matheus Nunes,DEF,133.3,4
+40,10,1,Greedy,Riccardo Calafiori,DEF,132.7,4
+41,11,1,Greedy,Neco Williams,DEF,132.2,4
+42,11,2,Supply-demand,Enzo Le Fée,MID,155.6,4
+43,11,3,Exact DP,Robert Sánchez,GKP,129.2,4
+44,11,4,Lookahead,Caoimhín Kelleher,GKP,129,4
+45,12,4,Lookahead,Nathan Collins,DEF,132,4
+46,12,3,Exact DP,Kevin Schade,MID,155.5,4
+47,12,2,Supply-demand,William Osula,FWD,125.9,4
+48,12,1,Greedy,Antonín Kinsky,GKP,127.8,4
+49,13,1,Greedy,Thierno Barry,FWD,114.8,4
+50,13,2,Supply-demand,Chris Richards,DEF,129.5,4
+51,13,3,Exact DP,Emiliano Buendía,MID,152.6,4
+52,13,4,Lookahead,Bart Verbruggen,GKP,127.4,4
+53,14,4,Lookahead,Josko Gvardiol,DEF,128.7,4
+54,14,3,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,4
+55,14,2,Supply-demand,Nick Woltemade,FWD,113.9,4
+56,14,1,Greedy,Brian Brobbey,FWD,112,4
+57,15,1,Greedy,Georginio Rutter,FWD,111.8,4
+58,15,2,Supply-demand,Rayan,MID,150.8,4
+59,15,3,Exact DP,Jack Hinshelwood,MID,149.5,4
+60,15,4,Lookahead,Jurriën Timber,DEF,123,4
+1,1,1,Greedy,Bruno Fernandes,MID,243.6,5
+2,1,2,Exact DP,Erling Haaland,FWD,224.7,5
+3,1,3,Lookahead,Bukayo Saka,MID,204.1,5
+4,1,4,Supply-demand,David Raya,GKP,144,5
+5,2,4,Supply-demand,Gabriel Magalhães,DEF,182.8,5
+6,2,3,Lookahead,Bryan Mbeumo,MID,184.6,5
+7,2,2,Exact DP,João Pedro,FWD,169.4,5
+8,2,1,Greedy,Iliman Ndiaye,MID,178.5,5
+9,3,1,Greedy,Morgan Gibbs-White,MID,173.3,5
+10,3,2,Exact DP,Igor Thiago,FWD,162.3,5
+11,3,3,Lookahead,Virgil van Dijk,DEF,172.6,5
+12,3,4,Supply-demand,Alisson Becker,GKP,141.8,5
+13,4,4,Supply-demand,Nico O'Reilly,DEF,169.7,5
+14,4,3,Lookahead,Enzo Fernández,MID,171.7,5
+15,4,2,Exact DP,Malick Thiaw,DEF,160.5,5
+16,4,1,Greedy,Cole Palmer,MID,170.2,5
+17,5,1,Greedy,Dominik Szoboszlai,MID,170,5
+18,5,2,Exact DP,Mats Wieffer,DEF,151.9,5
+19,5,3,Lookahead,Ollie Watkins,FWD,152.7,5
+20,5,4,Supply-demand,Jan Paul van Hecke,DEF,149.4,5
+21,6,4,Supply-demand,Dominic Calvert-Lewin,FWD,150.6,5
+22,6,3,Lookahead,Kai Havertz,FWD,146.2,5
+23,6,2,Exact DP,Ian Maatsen,DEF,146.9,5
+24,6,1,Greedy,Marc Guéhi,DEF,146.8,5
+25,7,1,Greedy,James Tarkowski,DEF,141.4,5
+26,7,2,Exact DP,Florian Wirtz,MID,165,5
+27,7,3,Lookahead,Alexander Isak,FWD,131.7,5
+28,7,4,Supply-demand,Milos Kerkez,DEF,140.9,5
+29,8,4,Supply-demand,Marcus Tavernier,MID,163.6,5
+30,8,3,Lookahead,Pedro Porro,DEF,140.4,5
+31,8,2,Exact DP,Jérémy Doku,MID,161.8,5
+32,8,1,Greedy,Gianluigi Donnarumma,GKP,135.1,5
+33,9,1,Greedy,Adrien Truffert,DEF,134.8,5
+34,9,2,Exact DP,Jaydee Canvot,DEF,133.4,5
+35,9,3,Lookahead,Matheus Nunes,DEF,133.3,5
+36,9,4,Supply-demand,Declan Rice,MID,158.1,5
+37,10,4,Supply-demand,Dango Ouattara,MID,156.4,5
+38,10,3,Lookahead,Riccardo Calafiori,DEF,132.7,5
+39,10,2,Exact DP,Senne Lammens,GKP,134,5
+40,10,1,Greedy,Neco Williams,DEF,132.2,5
+41,11,1,Greedy,Nathan Collins,DEF,132,5
+42,11,2,Exact DP,Chris Richards,DEF,129.5,5
+43,11,3,Lookahead,Josko Gvardiol,DEF,128.7,5
+44,11,4,Supply-demand,Antoine Semenyo,MID,155.7,5
+45,12,4,Supply-demand,William Osula,FWD,125.9,5
+46,12,3,Lookahead,Enzo Le Fée,MID,155.6,5
+47,12,2,Exact DP,Kevin Schade,MID,155.5,5
+48,12,1,Greedy,Robert Sánchez,GKP,129.2,5
+49,13,1,Greedy,Thierno Barry,FWD,114.8,5
+50,13,2,Exact DP,Emiliano Buendía,MID,152.6,5
+51,13,3,Lookahead,Kiernan Dewsbury-Hall,MID,152.4,5
+52,13,4,Supply-demand,Jurriën Timber,DEF,123,5
+53,14,4,Supply-demand,Nick Woltemade,FWD,113.9,5
+54,14,3,Lookahead,Caoimhín Kelleher,GKP,129,5
+55,14,2,Exact DP,Antonín Kinsky,GKP,127.8,5
+56,14,1,Greedy,Brian Brobbey,FWD,112,5
+57,15,1,Greedy,Georginio Rutter,FWD,111.8,5
+58,15,2,Exact DP,Rayan,MID,150.8,5
+59,15,3,Lookahead,Bart Verbruggen,GKP,127.4,5
+60,15,4,Supply-demand,Jack Hinshelwood,MID,149.5,5
+1,1,1,Greedy,Bruno Fernandes,MID,243.6,6
+2,1,2,Exact DP,Erling Haaland,FWD,224.7,6
+3,1,3,Supply-demand,Bukayo Saka,MID,204.1,6
+4,1,4,Lookahead,Gabriel Magalhães,DEF,182.8,6
+5,2,4,Lookahead,Bryan Mbeumo,MID,184.6,6
+6,2,3,Supply-demand,Virgil van Dijk,DEF,172.6,6
+7,2,2,Exact DP,João Pedro,FWD,169.4,6
+8,2,1,Greedy,Iliman Ndiaye,MID,178.5,6
+9,3,1,Greedy,Morgan Gibbs-White,MID,173.3,6
+10,3,2,Exact DP,Igor Thiago,FWD,162.3,6
+11,3,3,Supply-demand,Nico O'Reilly,DEF,169.7,6
+12,3,4,Lookahead,Enzo Fernández,MID,171.7,6
+13,4,4,Lookahead,Malick Thiaw,DEF,160.5,6
+14,4,3,Supply-demand,Cole Palmer,MID,170.2,6
+15,4,2,Exact DP,Mats Wieffer,DEF,151.9,6
+16,4,1,Greedy,Dominik Szoboszlai,MID,170,6
+17,5,1,Greedy,Florian Wirtz,MID,165,6
+18,5,2,Exact DP,Jan Paul van Hecke,DEF,149.4,6
+19,5,3,Supply-demand,Marcus Tavernier,MID,163.6,6
+20,5,4,Lookahead,Ollie Watkins,FWD,152.7,6
+21,6,4,Lookahead,Dominic Calvert-Lewin,FWD,150.6,6
+22,6,3,Supply-demand,Jérémy Doku,MID,161.8,6
+23,6,2,Exact DP,Ian Maatsen,DEF,146.9,6
+24,6,1,Greedy,Marc Guéhi,DEF,146.8,6
+25,7,1,Greedy,Kai Havertz,FWD,146.2,6
+26,7,2,Exact DP,David Raya,GKP,144,6
+27,7,3,Supply-demand,Declan Rice,MID,158.1,6
+28,7,4,Lookahead,Alexander Isak,FWD,131.7,6
+29,8,4,Lookahead,James Tarkowski,DEF,141.4,6
+30,8,3,Supply-demand,Alisson Becker,GKP,141.8,6
+31,8,2,Exact DP,Milos Kerkez,DEF,140.9,6
+32,8,1,Greedy,Pedro Porro,DEF,140.4,6
+33,9,1,Greedy,Gianluigi Donnarumma,GKP,135.1,6
+34,9,2,Exact DP,Adrien Truffert,DEF,134.8,6
+35,9,3,Supply-demand,Senne Lammens,GKP,134,6
+36,9,4,Lookahead,Jaydee Canvot,DEF,133.4,6
+37,10,4,Lookahead,Matheus Nunes,DEF,133.3,6
+38,10,3,Supply-demand,Riccardo Calafiori,DEF,132.7,6
+39,10,2,Exact DP,Dango Ouattara,MID,156.4,6
+40,10,1,Greedy,Neco Williams,DEF,132.2,6
+41,11,1,Greedy,Nathan Collins,DEF,132,6
+42,11,2,Exact DP,Antoine Semenyo,MID,155.7,6
+43,11,3,Supply-demand,Chris Richards,DEF,129.5,6
+44,11,4,Lookahead,Enzo Le Fée,MID,155.6,6
+45,12,4,Lookahead,Kevin Schade,MID,155.5,6
+46,12,3,Supply-demand,William Osula,FWD,125.9,6
+47,12,2,Exact DP,Emiliano Buendía,MID,152.6,6
+48,12,1,Greedy,Robert Sánchez,GKP,129.2,6
+49,13,1,Greedy,Josko Gvardiol,DEF,128.7,6
+50,13,2,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,6
+51,13,3,Supply-demand,Jurriën Timber,DEF,123,6
+52,13,4,Lookahead,Caoimhín Kelleher,GKP,129,6
+53,14,4,Lookahead,Rayan,MID,150.8,6
+54,14,3,Supply-demand,Thierno Barry,FWD,114.8,6
+55,14,2,Exact DP,Antonín Kinsky,GKP,127.8,6
+56,14,1,Greedy,Nick Woltemade,FWD,113.9,6
+57,15,1,Greedy,Brian Brobbey,FWD,112,6
+58,15,2,Exact DP,Jack Hinshelwood,MID,149.5,6
+59,15,3,Supply-demand,Georginio Rutter,FWD,111.8,6
+60,15,4,Lookahead,Bart Verbruggen,GKP,127.4,6
+1,1,1,Lookahead,Bruno Fernandes,MID,243.6,7
+2,1,2,Greedy,Erling Haaland,FWD,224.7,7
+3,1,3,Supply-demand,Bukayo Saka,MID,204.1,7
+4,1,4,Exact DP,Gabriel Magalhães,DEF,182.8,7
+5,2,4,Exact DP,João Pedro,FWD,169.4,7
+6,2,3,Supply-demand,Virgil van Dijk,DEF,172.6,7
+7,2,2,Greedy,Bryan Mbeumo,MID,184.6,7
+8,2,1,Lookahead,Iliman Ndiaye,MID,178.5,7
+9,3,1,Lookahead,Igor Thiago,FWD,162.3,7
+10,3,2,Greedy,Morgan Gibbs-White,MID,173.3,7
+11,3,3,Supply-demand,Nico O'Reilly,DEF,169.7,7
+12,3,4,Exact DP,Ollie Watkins,FWD,152.7,7
+13,4,4,Exact DP,Dominic Calvert-Lewin,FWD,150.6,7
+14,4,3,Supply-demand,Enzo Fernández,MID,171.7,7
+15,4,2,Greedy,Cole Palmer,MID,170.2,7
+16,4,1,Lookahead,Malick Thiaw,DEF,160.5,7
+17,5,1,Lookahead,Dominik Szoboszlai,MID,170,7
+18,5,2,Greedy,Florian Wirtz,MID,165,7
+19,5,3,Supply-demand,Marcus Tavernier,MID,163.6,7
+20,5,4,Exact DP,Mats Wieffer,DEF,151.9,7
+21,6,4,Exact DP,Jan Paul van Hecke,DEF,149.4,7
+22,6,3,Supply-demand,Jérémy Doku,MID,161.8,7
+23,6,2,Greedy,Declan Rice,MID,158.1,7
+24,6,1,Lookahead,Kai Havertz,FWD,146.2,7
+25,7,1,Lookahead,Alexander Isak,FWD,131.7,7
+26,7,2,Greedy,Ian Maatsen,DEF,146.9,7
+27,7,3,Supply-demand,Dango Ouattara,MID,156.4,7
+28,7,4,Exact DP,David Raya,GKP,144,7
+29,8,4,Exact DP,Marc Guéhi,DEF,146.8,7
+30,8,3,Supply-demand,James Tarkowski,DEF,141.4,7
+31,8,2,Greedy,Alisson Becker,GKP,141.8,7
+32,8,1,Lookahead,Milos Kerkez,DEF,140.9,7
+33,9,1,Lookahead,Pedro Porro,DEF,140.4,7
+34,9,2,Greedy,Gianluigi Donnarumma,GKP,135.1,7
+35,9,3,Supply-demand,Adrien Truffert,DEF,134.8,7
+36,9,4,Exact DP,Senne Lammens,GKP,134,7
+37,10,4,Exact DP,Jaydee Canvot,DEF,133.4,7
+38,10,3,Supply-demand,Matheus Nunes,DEF,133.3,7
+39,10,2,Greedy,Riccardo Calafiori,DEF,132.7,7
+40,10,1,Lookahead,Antoine Semenyo,MID,155.7,7
+41,11,1,Lookahead,Enzo Le Fée,MID,155.6,7
+42,11,2,Greedy,Neco Williams,DEF,132.2,7
+43,11,3,Supply-demand,Robert Sánchez,GKP,129.2,7
+44,11,4,Exact DP,Kevin Schade,MID,155.5,7
+45,12,4,Exact DP,Emiliano Buendía,MID,152.6,7
+46,12,3,Supply-demand,William Osula,FWD,125.9,7
+47,12,2,Greedy,Nathan Collins,DEF,132,7
+48,12,1,Lookahead,Chris Richards,DEF,129.5,7
+49,13,1,Lookahead,Josko Gvardiol,DEF,128.7,7
+50,13,2,Greedy,Jurriën Timber,DEF,123,7
+51,13,3,Supply-demand,Caoimhín Kelleher,GKP,129,7
+52,13,4,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,7
+53,14,4,Exact DP,Rayan,MID,150.8,7
+54,14,3,Supply-demand,Thierno Barry,FWD,114.8,7
+55,14,2,Greedy,Nick Woltemade,FWD,113.9,7
+56,14,1,Lookahead,Antonín Kinsky,GKP,127.8,7
+57,15,1,Lookahead,Bart Verbruggen,GKP,127.4,7
+58,15,2,Greedy,Brian Brobbey,FWD,112,7
+59,15,3,Supply-demand,Georginio Rutter,FWD,111.8,7
+60,15,4,Exact DP,Jack Hinshelwood,MID,149.5,7
+1,1,1,Lookahead,Bruno Fernandes,MID,243.6,8
+2,1,2,Greedy,Erling Haaland,FWD,224.7,8
+3,1,3,Exact DP,João Pedro,FWD,169.4,8
+4,1,4,Supply-demand,David Raya,GKP,144,8
+5,2,4,Supply-demand,Bukayo Saka,MID,204.1,8
+6,2,3,Exact DP,Gabriel Magalhães,DEF,182.8,8
+7,2,2,Greedy,Bryan Mbeumo,MID,184.6,8
+8,2,1,Lookahead,Virgil van Dijk,DEF,172.6,8
+9,3,1,Lookahead,Iliman Ndiaye,MID,178.5,8
+10,3,2,Greedy,Morgan Gibbs-White,MID,173.3,8
+11,3,3,Exact DP,Igor Thiago,FWD,162.3,8
+12,3,4,Supply-demand,Nico O'Reilly,DEF,169.7,8
+13,4,4,Supply-demand,Enzo Fernández,MID,171.7,8
+14,4,3,Exact DP,Ollie Watkins,FWD,152.7,8
+15,4,2,Greedy,Cole Palmer,MID,170.2,8
+16,4,1,Lookahead,Dominik Szoboszlai,MID,170,8
+17,5,1,Lookahead,Dominic Calvert-Lewin,FWD,150.6,8
+18,5,2,Greedy,Florian Wirtz,MID,165,8
+19,5,3,Exact DP,Malick Thiaw,DEF,160.5,8
+20,5,4,Supply-demand,Mats Wieffer,DEF,151.9,8
+21,6,4,Supply-demand,Marcus Tavernier,MID,163.6,8
+22,6,3,Exact DP,Jan Paul van Hecke,DEF,149.4,8
+23,6,2,Greedy,Jérémy Doku,MID,161.8,8
+24,6,1,Lookahead,Ian Maatsen,DEF,146.9,8
+25,7,1,Lookahead,Kai Havertz,FWD,146.2,8
+26,7,2,Greedy,Marc Guéhi,DEF,146.8,8
+27,7,3,Exact DP,James Tarkowski,DEF,141.4,8
+28,7,4,Supply-demand,Milos Kerkez,DEF,140.9,8
+29,8,4,Supply-demand,Alisson Becker,GKP,141.8,8
+30,8,3,Exact DP,Pedro Porro,DEF,140.4,8
+31,8,2,Greedy,Gianluigi Donnarumma,GKP,135.1,8
+32,8,1,Lookahead,Alexander Isak,FWD,131.7,8
+33,9,1,Lookahead,Declan Rice,MID,158.1,8
+34,9,2,Greedy,Adrien Truffert,DEF,134.8,8
+35,9,3,Exact DP,Senne Lammens,GKP,134,8
+36,9,4,Supply-demand,Jaydee Canvot,DEF,133.4,8
+37,10,4,Supply-demand,Matheus Nunes,DEF,133.3,8
+38,10,3,Exact DP,Dango Ouattara,MID,156.4,8
+39,10,2,Greedy,Riccardo Calafiori,DEF,132.7,8
+40,10,1,Lookahead,Neco Williams,DEF,132.2,8
+41,11,1,Lookahead,Antoine Semenyo,MID,155.7,8
+42,11,2,Greedy,Nathan Collins,DEF,132,8
+43,11,3,Exact DP,Enzo Le Fée,MID,155.6,8
+44,11,4,Supply-demand,Kevin Schade,MID,155.5,8
+45,12,4,Supply-demand,William Osula,FWD,125.9,8
+46,12,3,Exact DP,Emiliano Buendía,MID,152.6,8
+47,12,2,Greedy,Chris Richards,DEF,129.5,8
+48,12,1,Lookahead,Robert Sánchez,GKP,129.2,8
+49,13,1,Lookahead,Caoimhín Kelleher,GKP,129,8
+50,13,2,Greedy,Antonín Kinsky,GKP,127.8,8
+51,13,3,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,8
+52,13,4,Supply-demand,Thierno Barry,FWD,114.8,8
+53,14,4,Supply-demand,Nick Woltemade,FWD,113.9,8
+54,14,3,Exact DP,Bart Verbruggen,GKP,127.4,8
+55,14,2,Greedy,Brian Brobbey,FWD,112,8
+56,14,1,Lookahead,Josko Gvardiol,DEF,128.7,8
+57,15,1,Lookahead,Jurriën Timber,DEF,123,8
+58,15,2,Greedy,Georginio Rutter,FWD,111.8,8
+59,15,3,Exact DP,Rayan,MID,150.8,8
+60,15,4,Supply-demand,Jack Hinshelwood,MID,149.5,8
+1,1,1,Lookahead,Bruno Fernandes,MID,243.6,9
+2,1,2,Supply-demand,Erling Haaland,FWD,224.7,9
+3,1,3,Greedy,Bukayo Saka,MID,204.1,9
+4,1,4,Exact DP,Gabriel Magalhães,DEF,182.8,9
+5,2,4,Exact DP,João Pedro,FWD,169.4,9
+6,2,3,Greedy,Bryan Mbeumo,MID,184.6,9
+7,2,2,Supply-demand,Virgil van Dijk,DEF,172.6,9
+8,2,1,Lookahead,Iliman Ndiaye,MID,178.5,9
+9,3,1,Lookahead,Nico O'Reilly,DEF,169.7,9
+10,3,2,Supply-demand,Morgan Gibbs-White,MID,173.3,9
+11,3,3,Greedy,Enzo Fernández,MID,171.7,9
+12,3,4,Exact DP,Igor Thiago,FWD,162.3,9
+13,4,4,Exact DP,Ollie Watkins,FWD,152.7,9
+14,4,3,Greedy,Cole Palmer,MID,170.2,9
+15,4,2,Supply-demand,Dominik Szoboszlai,MID,170,9
+16,4,1,Lookahead,Malick Thiaw,DEF,160.5,9
+17,5,1,Lookahead,Florian Wirtz,MID,165,9
+18,5,2,Supply-demand,Marcus Tavernier,MID,163.6,9
+19,5,3,Greedy,Jérémy Doku,MID,161.8,9
+20,5,4,Exact DP,Mats Wieffer,DEF,151.9,9
+21,6,4,Exact DP,Jan Paul van Hecke,DEF,149.4,9
+22,6,3,Greedy,Dominic Calvert-Lewin,FWD,150.6,9
+23,6,2,Supply-demand,Declan Rice,MID,158.1,9
+24,6,1,Lookahead,Kai Havertz,FWD,146.2,9
+25,7,1,Lookahead,Alexander Isak,FWD,131.7,9
+26,7,2,Supply-demand,Ian Maatsen,DEF,146.9,9
+27,7,3,Greedy,Marc Guéhi,DEF,146.8,9
+28,7,4,Exact DP,David Raya,GKP,144,9
+29,8,4,Exact DP,Alisson Becker,GKP,141.8,9
+30,8,3,Greedy,James Tarkowski,DEF,141.4,9
+31,8,2,Supply-demand,Dango Ouattara,MID,156.4,9
+32,8,1,Lookahead,Milos Kerkez,DEF,140.9,9
+33,9,1,Lookahead,Pedro Porro,DEF,140.4,9
+34,9,2,Supply-demand,Gianluigi Donnarumma,GKP,135.1,9
+35,9,3,Greedy,Adrien Truffert,DEF,134.8,9
+36,9,4,Exact DP,Jaydee Canvot,DEF,133.4,9
+37,10,4,Exact DP,Matheus Nunes,DEF,133.3,9
+38,10,3,Greedy,Senne Lammens,GKP,134,9
+39,10,2,Supply-demand,Robert Sánchez,GKP,129.2,9
+40,10,1,Lookahead,Riccardo Calafiori,DEF,132.7,9
+41,11,1,Lookahead,William Osula,FWD,125.9,9
+42,11,2,Supply-demand,Neco Williams,DEF,132.2,9
+43,11,3,Greedy,Nathan Collins,DEF,132,9
+44,11,4,Exact DP,Antoine Semenyo,MID,155.7,9
+45,12,4,Exact DP,Enzo Le Fée,MID,155.6,9
+46,12,3,Greedy,Chris Richards,DEF,129.5,9
+47,12,2,Supply-demand,Josko Gvardiol,DEF,128.7,9
+48,12,1,Lookahead,Kevin Schade,MID,155.5,9
+49,13,1,Lookahead,Emiliano Buendía,MID,152.6,9
+50,13,2,Supply-demand,Thierno Barry,FWD,114.8,9
+51,13,3,Greedy,Caoimhín Kelleher,GKP,129,9
+52,13,4,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,9
+53,14,4,Exact DP,Rayan,MID,150.8,9
+54,14,3,Greedy,Nick Woltemade,FWD,113.9,9
+55,14,2,Supply-demand,Jurriën Timber,DEF,123,9
+56,14,1,Lookahead,Antonín Kinsky,GKP,127.8,9
+57,15,1,Lookahead,Bart Verbruggen,GKP,127.4,9
+58,15,2,Supply-demand,Brian Brobbey,FWD,112,9
+59,15,3,Greedy,Georginio Rutter,FWD,111.8,9
+60,15,4,Exact DP,Jack Hinshelwood,MID,149.5,9
+1,1,1,Lookahead,Bruno Fernandes,MID,243.6,10
+2,1,2,Supply-demand,Erling Haaland,FWD,224.7,10
+3,1,3,Exact DP,João Pedro,FWD,169.4,10
+4,1,4,Greedy,Bukayo Saka,MID,204.1,10
+5,2,4,Greedy,Bryan Mbeumo,MID,184.6,10
+6,2,3,Exact DP,Gabriel Magalhães,DEF,182.8,10
+7,2,2,Supply-demand,Virgil van Dijk,DEF,172.6,10
+8,2,1,Lookahead,Iliman Ndiaye,MID,178.5,10
+9,3,1,Lookahead,Igor Thiago,FWD,162.3,10
+10,3,2,Supply-demand,Nico O'Reilly,DEF,169.7,10
+11,3,3,Exact DP,Ollie Watkins,FWD,152.7,10
+12,3,4,Greedy,Morgan Gibbs-White,MID,173.3,10
+13,4,4,Greedy,Enzo Fernández,MID,171.7,10
+14,4,3,Exact DP,Dominic Calvert-Lewin,FWD,150.6,10
+15,4,2,Supply-demand,Cole Palmer,MID,170.2,10
+16,4,1,Lookahead,Malick Thiaw,DEF,160.5,10
+17,5,1,Lookahead,Mats Wieffer,DEF,151.9,10
+18,5,2,Supply-demand,Dominik Szoboszlai,MID,170,10
+19,5,3,Exact DP,Jan Paul van Hecke,DEF,149.4,10
+20,5,4,Greedy,Florian Wirtz,MID,165,10
+21,6,4,Greedy,Ian Maatsen,DEF,146.9,10
+22,6,3,Exact DP,Marc Guéhi,DEF,146.8,10
+23,6,2,Supply-demand,Marcus Tavernier,MID,163.6,10
+24,6,1,Lookahead,Kai Havertz,FWD,146.2,10
+25,7,1,Lookahead,James Tarkowski,DEF,141.4,10
+26,7,2,Supply-demand,Jérémy Doku,MID,161.8,10
+27,7,3,Exact DP,David Raya,GKP,144,10
+28,7,4,Greedy,Alisson Becker,GKP,141.8,10
+29,8,4,Greedy,Milos Kerkez,DEF,140.9,10
+30,8,3,Exact DP,Pedro Porro,DEF,140.4,10
+31,8,2,Supply-demand,Declan Rice,MID,158.1,10
+32,8,1,Lookahead,Gianluigi Donnarumma,GKP,135.1,10
+33,9,1,Lookahead,Alexander Isak,FWD,131.7,10
+34,9,2,Supply-demand,Senne Lammens,GKP,134,10
+35,9,3,Exact DP,Adrien Truffert,DEF,134.8,10
+36,9,4,Greedy,Jaydee Canvot,DEF,133.4,10
+37,10,4,Greedy,Matheus Nunes,DEF,133.3,10
+38,10,3,Exact DP,Dango Ouattara,MID,156.4,10
+39,10,2,Supply-demand,Robert Sánchez,GKP,129.2,10
+40,10,1,Lookahead,Riccardo Calafiori,DEF,132.7,10
+41,11,1,Lookahead,Neco Williams,DEF,132.2,10
+42,11,2,Supply-demand,William Osula,FWD,125.9,10
+43,11,3,Exact DP,Antoine Semenyo,MID,155.7,10
+44,11,4,Greedy,Nathan Collins,DEF,132,10
+45,12,4,Greedy,Caoimhín Kelleher,GKP,129,10
+46,12,3,Exact DP,Enzo Le Fée,MID,155.6,10
+47,12,2,Supply-demand,Chris Richards,DEF,129.5,10
+48,12,1,Lookahead,Kevin Schade,MID,155.5,10
+49,13,1,Lookahead,Emiliano Buendía,MID,152.6,10
+50,13,2,Supply-demand,Thierno Barry,FWD,114.8,10
+51,13,3,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,10
+52,13,4,Greedy,Nick Woltemade,FWD,113.9,10
+53,14,4,Greedy,Brian Brobbey,FWD,112,10
+54,14,3,Exact DP,Rayan,MID,150.8,10
+55,14,2,Supply-demand,Josko Gvardiol,DEF,128.7,10
+56,14,1,Lookahead,Antonín Kinsky,GKP,127.8,10
+57,15,1,Lookahead,Jack Hinshelwood,MID,149.5,10
+58,15,2,Supply-demand,Jurriën Timber,DEF,123,10
+59,15,3,Exact DP,Bart Verbruggen,GKP,127.4,10
+60,15,4,Greedy,Georginio Rutter,FWD,111.8,10
+1,1,1,Lookahead,Bruno Fernandes,MID,243.6,11
+2,1,2,Exact DP,Erling Haaland,FWD,224.7,11
+3,1,3,Greedy,Bukayo Saka,MID,204.1,11
+4,1,4,Supply-demand,David Raya,GKP,144,11
+5,2,4,Supply-demand,Gabriel Magalhães,DEF,182.8,11
+6,2,3,Greedy,Bryan Mbeumo,MID,184.6,11
+7,2,2,Exact DP,João Pedro,FWD,169.4,11
+8,2,1,Lookahead,Iliman Ndiaye,MID,178.5,11
+9,3,1,Lookahead,Igor Thiago,FWD,162.3,11
+10,3,2,Exact DP,Virgil van Dijk,DEF,172.6,11
+11,3,3,Greedy,Morgan Gibbs-White,MID,173.3,11
+12,3,4,Supply-demand,Alisson Becker,GKP,141.8,11
+13,4,4,Supply-demand,Nico O'Reilly,DEF,169.7,11
+14,4,3,Greedy,Enzo Fernández,MID,171.7,11
+15,4,2,Exact DP,Malick Thiaw,DEF,160.5,11
+16,4,1,Lookahead,Ollie Watkins,FWD,152.7,11
+17,5,1,Lookahead,Dominic Calvert-Lewin,FWD,150.6,11
+18,5,2,Exact DP,Kai Havertz,FWD,146.2,11
+19,5,3,Greedy,Cole Palmer,MID,170.2,11
+20,5,4,Supply-demand,Mats Wieffer,DEF,151.9,11
+21,6,4,Supply-demand,Dominik Szoboszlai,MID,170,11
+22,6,3,Greedy,Jan Paul van Hecke,DEF,149.4,11
+23,6,2,Exact DP,Ian Maatsen,DEF,146.9,11
+24,6,1,Lookahead,Marc Guéhi,DEF,146.8,11
+25,7,1,Lookahead,Florian Wirtz,MID,165,11
+26,7,2,Exact DP,James Tarkowski,DEF,141.4,11
+27,7,3,Greedy,Milos Kerkez,DEF,140.9,11
+28,7,4,Supply-demand,Alexander Isak,FWD,131.7,11
+29,8,4,Supply-demand,Marcus Tavernier,MID,163.6,11
+30,8,3,Greedy,Pedro Porro,DEF,140.4,11
+31,8,2,Exact DP,Jérémy Doku,MID,161.8,11
+32,8,1,Lookahead,Declan Rice,MID,158.1,11
+33,9,1,Lookahead,Adrien Truffert,DEF,134.8,11
+34,9,2,Exact DP,Dango Ouattara,MID,156.4,11
+35,9,3,Greedy,Gianluigi Donnarumma,GKP,135.1,11
+36,9,4,Supply-demand,Antoine Semenyo,MID,155.7,11
+37,10,4,Supply-demand,Enzo Le Fée,MID,155.6,11
+38,10,3,Greedy,Senne Lammens,GKP,134,11
+39,10,2,Exact DP,Jaydee Canvot,DEF,133.4,11
+40,10,1,Lookahead,Matheus Nunes,DEF,133.3,11
+41,11,1,Lookahead,Riccardo Calafiori,DEF,132.7,11
+42,11,2,Exact DP,Kevin Schade,MID,155.5,11
+43,11,3,Greedy,Neco Williams,DEF,132.2,11
+44,11,4,Supply-demand,Nathan Collins,DEF,132,11
+45,12,4,Supply-demand,William Osula,FWD,125.9,11
+46,12,3,Greedy,Chris Richards,DEF,129.5,11
+47,12,2,Exact DP,Emiliano Buendía,MID,152.6,11
+48,12,1,Lookahead,Josko Gvardiol,DEF,128.7,11
+49,13,1,Lookahead,Kiernan Dewsbury-Hall,MID,152.4,11
+50,13,2,Exact DP,Robert Sánchez,GKP,129.2,11
+51,13,3,Greedy,Thierno Barry,FWD,114.8,11
+52,13,4,Supply-demand,Jurriën Timber,DEF,123,11
+53,14,4,Supply-demand,Nick Woltemade,FWD,113.9,11
+54,14,3,Greedy,Brian Brobbey,FWD,112,11
+55,14,2,Exact DP,Caoimhín Kelleher,GKP,129,11
+56,14,1,Lookahead,Antonín Kinsky,GKP,127.8,11
+57,15,1,Lookahead,Bart Verbruggen,GKP,127.4,11
+58,15,2,Exact DP,Rayan,MID,150.8,11
+59,15,3,Greedy,Georginio Rutter,FWD,111.8,11
+60,15,4,Supply-demand,Jack Hinshelwood,MID,149.5,11
+1,1,1,Lookahead,Bruno Fernandes,MID,243.6,12
+2,1,2,Exact DP,Erling Haaland,FWD,224.7,12
+3,1,3,Supply-demand,Bukayo Saka,MID,204.1,12
+4,1,4,Greedy,Bryan Mbeumo,MID,184.6,12
+5,2,4,Greedy,Gabriel Magalhães,DEF,182.8,12
+6,2,3,Supply-demand,Virgil van Dijk,DEF,172.6,12
+7,2,2,Exact DP,João Pedro,FWD,169.4,12
+8,2,1,Lookahead,Iliman Ndiaye,MID,178.5,12
+9,3,1,Lookahead,Igor Thiago,FWD,162.3,12
+10,3,2,Exact DP,Nico O'Reilly,DEF,169.7,12
+11,3,3,Supply-demand,Morgan Gibbs-White,MID,173.3,12
+12,3,4,Greedy,Enzo Fernández,MID,171.7,12
+13,4,4,Greedy,Cole Palmer,MID,170.2,12
+14,4,3,Supply-demand,Dominik Szoboszlai,MID,170,12
+15,4,2,Exact DP,Ollie Watkins,FWD,152.7,12
+16,4,1,Lookahead,Malick Thiaw,DEF,160.5,12
+17,5,1,Lookahead,Dominic Calvert-Lewin,FWD,150.6,12
+18,5,2,Exact DP,Mats Wieffer,DEF,151.9,12
+19,5,3,Supply-demand,Florian Wirtz,MID,165,12
+20,5,4,Greedy,Marcus Tavernier,MID,163.6,12
+21,6,4,Greedy,Jérémy Doku,MID,161.8,12
+22,6,3,Supply-demand,Declan Rice,MID,158.1,12
+23,6,2,Exact DP,Jan Paul van Hecke,DEF,149.4,12
+24,6,1,Lookahead,Ian Maatsen,DEF,146.9,12
+25,7,1,Lookahead,Kai Havertz,FWD,146.2,12
+26,7,2,Exact DP,Marc Guéhi,DEF,146.8,12
+27,7,3,Supply-demand,David Raya,GKP,144,12
+28,7,4,Greedy,Alisson Becker,GKP,141.8,12
+29,8,4,Greedy,James Tarkowski,DEF,141.4,12
+30,8,3,Supply-demand,Gianluigi Donnarumma,GKP,135.1,12
+31,8,2,Exact DP,Milos Kerkez,DEF,140.9,12
+32,8,1,Lookahead,Pedro Porro,DEF,140.4,12
+33,9,1,Lookahead,Adrien Truffert,DEF,134.8,12
+34,9,2,Exact DP,Senne Lammens,GKP,134,12
+35,9,3,Supply-demand,Alexander Isak,FWD,131.7,12
+36,9,4,Greedy,Jaydee Canvot,DEF,133.4,12
+37,10,4,Greedy,Matheus Nunes,DEF,133.3,12
+38,10,3,Supply-demand,Riccardo Calafiori,DEF,132.7,12
+39,10,2,Exact DP,Dango Ouattara,MID,156.4,12
+40,10,1,Lookahead,Neco Williams,DEF,132.2,12
+41,11,1,Lookahead,Antoine Semenyo,MID,155.7,12
+42,11,2,Exact DP,Enzo Le Fée,MID,155.6,12
+43,11,3,Supply-demand,William Osula,FWD,125.9,12
+44,11,4,Greedy,Nathan Collins,DEF,132,12
+45,12,4,Greedy,Robert Sánchez,GKP,129.2,12
+46,12,3,Supply-demand,Chris Richards,DEF,129.5,12
+47,12,2,Exact DP,Kevin Schade,MID,155.5,12
+48,12,1,Lookahead,Emiliano Buendía,MID,152.6,12
+49,13,1,Lookahead,Kiernan Dewsbury-Hall,MID,152.4,12
+50,13,2,Exact DP,Caoimhín Kelleher,GKP,129,12
+51,13,3,Supply-demand,Thierno Barry,FWD,114.8,12
+52,13,4,Greedy,Nick Woltemade,FWD,113.9,12
+53,14,4,Greedy,Brian Brobbey,FWD,112,12
+54,14,3,Supply-demand,Josko Gvardiol,DEF,128.7,12
+55,14,2,Exact DP,Rayan,MID,150.8,12
+56,14,1,Lookahead,Antonín Kinsky,GKP,127.8,12
+57,15,1,Lookahead,Bart Verbruggen,GKP,127.4,12
+58,15,2,Exact DP,Jack Hinshelwood,MID,149.5,12
+59,15,3,Supply-demand,Jurriën Timber,DEF,123,12
+60,15,4,Greedy,Georginio Rutter,FWD,111.8,12
+1,1,1,Supply-demand,Bruno Fernandes,MID,243.6,13
+2,1,2,Greedy,Erling Haaland,FWD,224.7,13
+3,1,3,Lookahead,Bukayo Saka,MID,204.1,13
+4,1,4,Exact DP,Gabriel Magalhães,DEF,182.8,13
+5,2,4,Exact DP,João Pedro,FWD,169.4,13
+6,2,3,Lookahead,Bryan Mbeumo,MID,184.6,13
+7,2,2,Greedy,Iliman Ndiaye,MID,178.5,13
+8,2,1,Supply-demand,Morgan Gibbs-White,MID,173.3,13
+9,3,1,Supply-demand,Virgil van Dijk,DEF,172.6,13
+10,3,2,Greedy,Enzo Fernández,MID,171.7,13
+11,3,3,Lookahead,Nico O'Reilly,DEF,169.7,13
+12,3,4,Exact DP,Igor Thiago,FWD,162.3,13
+13,4,4,Exact DP,Ollie Watkins,FWD,152.7,13
+14,4,3,Lookahead,Cole Palmer,MID,170.2,13
+15,4,2,Greedy,Dominik Szoboszlai,MID,170,13
+16,4,1,Supply-demand,David Raya,GKP,144,13
+17,5,1,Supply-demand,Malick Thiaw,DEF,160.5,13
+18,5,2,Greedy,Florian Wirtz,MID,165,13
+19,5,3,Lookahead,Marcus Tavernier,MID,163.6,13
+20,5,4,Exact DP,Mats Wieffer,DEF,151.9,13
+21,6,4,Exact DP,Jan Paul van Hecke,DEF,149.4,13
+22,6,3,Lookahead,Dominic Calvert-Lewin,FWD,150.6,13
+23,6,2,Greedy,Jérémy Doku,MID,161.8,13
+24,6,1,Supply-demand,Ian Maatsen,DEF,146.9,13
+25,7,1,Supply-demand,Kai Havertz,FWD,146.2,13
+26,7,2,Greedy,Marc Guéhi,DEF,146.8,13
+27,7,3,Lookahead,Alexander Isak,FWD,131.7,13
+28,7,4,Exact DP,Alisson Becker,GKP,141.8,13
+29,8,4,Exact DP,James Tarkowski,DEF,141.4,13
+30,8,3,Lookahead,Milos Kerkez,DEF,140.9,13
+31,8,2,Greedy,Pedro Porro,DEF,140.4,13
+32,8,1,Supply-demand,Gianluigi Donnarumma,GKP,135.1,13
+33,9,1,Supply-demand,Declan Rice,MID,158.1,13
+34,9,2,Greedy,Adrien Truffert,DEF,134.8,13
+35,9,3,Lookahead,Senne Lammens,GKP,134,13
+36,9,4,Exact DP,Jaydee Canvot,DEF,133.4,13
+37,10,4,Exact DP,Dango Ouattara,MID,156.4,13
+38,10,3,Lookahead,William Osula,FWD,125.9,13
+39,10,2,Greedy,Matheus Nunes,DEF,133.3,13
+40,10,1,Supply-demand,Riccardo Calafiori,DEF,132.7,13
+41,11,1,Supply-demand,Antoine Semenyo,MID,155.7,13
+42,11,2,Greedy,Neco Williams,DEF,132.2,13
+43,11,3,Lookahead,Enzo Le Fée,MID,155.6,13
+44,11,4,Exact DP,Robert Sánchez,GKP,129.2,13
+45,12,4,Exact DP,Kevin Schade,MID,155.5,13
+46,12,3,Lookahead,Nathan Collins,DEF,132,13
+47,12,2,Greedy,Caoimhín Kelleher,GKP,129,13
+48,12,1,Supply-demand,Emiliano Buendía,MID,152.6,13
+49,13,1,Supply-demand,Chris Richards,DEF,129.5,13
+50,13,2,Greedy,Antonín Kinsky,GKP,127.8,13
+51,13,3,Lookahead,Bart Verbruggen,GKP,127.4,13
+52,13,4,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,13
+53,14,4,Exact DP,Rayan,MID,150.8,13
+54,14,3,Lookahead,Josko Gvardiol,DEF,128.7,13
+55,14,2,Greedy,Thierno Barry,FWD,114.8,13
+56,14,1,Supply-demand,Nick Woltemade,FWD,113.9,13
+57,15,1,Supply-demand,Brian Brobbey,FWD,112,13
+58,15,2,Greedy,Georginio Rutter,FWD,111.8,13
+59,15,3,Lookahead,Jurriën Timber,DEF,123,13
+60,15,4,Exact DP,Jack Hinshelwood,MID,149.5,13
+1,1,1,Supply-demand,Bruno Fernandes,MID,243.6,14
+2,1,2,Greedy,Erling Haaland,FWD,224.7,14
+3,1,3,Exact DP,João Pedro,FWD,169.4,14
+4,1,4,Lookahead,Gabriel Magalhães,DEF,182.8,14
+5,2,4,Lookahead,Bukayo Saka,MID,204.1,14
+6,2,3,Exact DP,Igor Thiago,FWD,162.3,14
+7,2,2,Greedy,Bryan Mbeumo,MID,184.6,14
+8,2,1,Supply-demand,David Raya,GKP,144,14
+9,3,1,Supply-demand,Virgil van Dijk,DEF,172.6,14
+10,3,2,Greedy,Iliman Ndiaye,MID,178.5,14
+11,3,3,Exact DP,Nico O'Reilly,DEF,169.7,14
+12,3,4,Lookahead,Morgan Gibbs-White,MID,173.3,14
+13,4,4,Lookahead,Enzo Fernández,MID,171.7,14
+14,4,3,Exact DP,Ollie Watkins,FWD,152.7,14
+15,4,2,Greedy,Cole Palmer,MID,170.2,14
+16,4,1,Supply-demand,Alisson Becker,GKP,141.8,14
+17,5,1,Supply-demand,Dominik Szoboszlai,MID,170,14
+18,5,2,Greedy,Florian Wirtz,MID,165,14
+19,5,3,Exact DP,Malick Thiaw,DEF,160.5,14
+20,5,4,Lookahead,Mats Wieffer,DEF,151.9,14
+21,6,4,Lookahead,Dominic Calvert-Lewin,FWD,150.6,14
+22,6,3,Exact DP,Jan Paul van Hecke,DEF,149.4,14
+23,6,2,Greedy,Marcus Tavernier,MID,163.6,14
+24,6,1,Supply-demand,Ian Maatsen,DEF,146.9,14
+25,7,1,Supply-demand,Kai Havertz,FWD,146.2,14
+26,7,2,Greedy,Marc Guéhi,DEF,146.8,14
+27,7,3,Exact DP,James Tarkowski,DEF,141.4,14
+28,7,4,Lookahead,Jérémy Doku,MID,161.8,14
+29,8,4,Lookahead,Alexander Isak,FWD,131.7,14
+30,8,3,Exact DP,Milos Kerkez,DEF,140.9,14
+31,8,2,Greedy,Pedro Porro,DEF,140.4,14
+32,8,1,Supply-demand,Adrien Truffert,DEF,134.8,14
+33,9,1,Supply-demand,Declan Rice,MID,158.1,14
+34,9,2,Greedy,Gianluigi Donnarumma,GKP,135.1,14
+35,9,3,Exact DP,Senne Lammens,GKP,134,14
+36,9,4,Lookahead,Jaydee Canvot,DEF,133.4,14
+37,10,4,Lookahead,William Osula,FWD,125.9,14
+38,10,3,Exact DP,Dango Ouattara,MID,156.4,14
+39,10,2,Greedy,Matheus Nunes,DEF,133.3,14
+40,10,1,Supply-demand,Riccardo Calafiori,DEF,132.7,14
+41,11,1,Supply-demand,Antoine Semenyo,MID,155.7,14
+42,11,2,Greedy,Neco Williams,DEF,132.2,14
+43,11,3,Exact DP,Enzo Le Fée,MID,155.6,14
+44,11,4,Lookahead,Nathan Collins,DEF,132,14
+45,12,4,Lookahead,Chris Richards,DEF,129.5,14
+46,12,3,Exact DP,Kevin Schade,MID,155.5,14
+47,12,2,Greedy,Robert Sánchez,GKP,129.2,14
+48,12,1,Supply-demand,Emiliano Buendía,MID,152.6,14
+49,13,1,Supply-demand,Josko Gvardiol,DEF,128.7,14
+50,13,2,Greedy,Jurriën Timber,DEF,123,14
+51,13,3,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,14
+52,13,4,Lookahead,Caoimhín Kelleher,GKP,129,14
+53,14,4,Lookahead,Rayan,MID,150.8,14
+54,14,3,Exact DP,Antonín Kinsky,GKP,127.8,14
+55,14,2,Greedy,Thierno Barry,FWD,114.8,14
+56,14,1,Supply-demand,Nick Woltemade,FWD,113.9,14
+57,15,1,Supply-demand,Brian Brobbey,FWD,112,14
+58,15,2,Greedy,Georginio Rutter,FWD,111.8,14
+59,15,3,Exact DP,Jack Hinshelwood,MID,149.5,14
+60,15,4,Lookahead,Bart Verbruggen,GKP,127.4,14
+1,1,1,Supply-demand,Bruno Fernandes,MID,243.6,15
+2,1,2,Lookahead,Erling Haaland,FWD,224.7,15
+3,1,3,Greedy,Bukayo Saka,MID,204.1,15
+4,1,4,Exact DP,Gabriel Magalhães,DEF,182.8,15
+5,2,4,Exact DP,João Pedro,FWD,169.4,15
+6,2,3,Greedy,Bryan Mbeumo,MID,184.6,15
+7,2,2,Lookahead,Igor Thiago,FWD,162.3,15
+8,2,1,Supply-demand,David Raya,GKP,144,15
+9,3,1,Supply-demand,Virgil van Dijk,DEF,172.6,15
+10,3,2,Lookahead,Iliman Ndiaye,MID,178.5,15
+11,3,3,Greedy,Morgan Gibbs-White,MID,173.3,15
+12,3,4,Exact DP,Nico O'Reilly,DEF,169.7,15
+13,4,4,Exact DP,Ollie Watkins,FWD,152.7,15
+14,4,3,Greedy,Enzo Fernández,MID,171.7,15
+15,4,2,Lookahead,Malick Thiaw,DEF,160.5,15
+16,4,1,Supply-demand,Mats Wieffer,DEF,151.9,15
+17,5,1,Supply-demand,Dominic Calvert-Lewin,FWD,150.6,15
+18,5,2,Lookahead,Cole Palmer,MID,170.2,15
+19,5,3,Greedy,Dominik Szoboszlai,MID,170,15
+20,5,4,Exact DP,Jan Paul van Hecke,DEF,149.4,15
+21,6,4,Exact DP,Kai Havertz,FWD,146.2,15
+22,6,3,Greedy,Ian Maatsen,DEF,146.9,15
+23,6,2,Lookahead,Florian Wirtz,MID,165,15
+24,6,1,Supply-demand,Alisson Becker,GKP,141.8,15
+25,7,1,Supply-demand,Marcus Tavernier,MID,163.6,15
+26,7,2,Lookahead,Marc Guéhi,DEF,146.8,15
+27,7,3,Greedy,James Tarkowski,DEF,141.4,15
+28,7,4,Exact DP,Milos Kerkez,DEF,140.9,15
+29,8,4,Exact DP,Jérémy Doku,MID,161.8,15
+30,8,3,Greedy,Pedro Porro,DEF,140.4,15
+31,8,2,Lookahead,Alexander Isak,FWD,131.7,15
+32,8,1,Supply-demand,Adrien Truffert,DEF,134.8,15
+33,9,1,Supply-demand,Declan Rice,MID,158.1,15
+34,9,2,Lookahead,Jaydee Canvot,DEF,133.4,15
+35,9,3,Greedy,Gianluigi Donnarumma,GKP,135.1,15
+36,9,4,Exact DP,Senne Lammens,GKP,134,15
+37,10,4,Exact DP,Matheus Nunes,DEF,133.3,15
+38,10,3,Greedy,Riccardo Calafiori,DEF,132.7,15
+39,10,2,Lookahead,Neco Williams,DEF,132.2,15
+40,10,1,Supply-demand,Nathan Collins,DEF,132,15
+41,11,1,Supply-demand,William Osula,FWD,125.9,15
+42,11,2,Lookahead,Dango Ouattara,MID,156.4,15
+43,11,3,Greedy,Chris Richards,DEF,129.5,15
+44,11,4,Exact DP,Antoine Semenyo,MID,155.7,15
+45,12,4,Exact DP,Enzo Le Fée,MID,155.6,15
+46,12,3,Greedy,Robert Sánchez,GKP,129.2,15
+47,12,2,Lookahead,Josko Gvardiol,DEF,128.7,15
+48,12,1,Supply-demand,Jurriën Timber,DEF,123,15
+49,13,1,Supply-demand,Kevin Schade,MID,155.5,15
+50,13,2,Lookahead,Emiliano Buendía,MID,152.6,15
+51,13,3,Greedy,Thierno Barry,FWD,114.8,15
+52,13,4,Exact DP,Caoimhín Kelleher,GKP,129,15
+53,14,4,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,15
+54,14,3,Greedy,Nick Woltemade,FWD,113.9,15
+55,14,2,Lookahead,Antonín Kinsky,GKP,127.8,15
+56,14,1,Supply-demand,Rayan,MID,150.8,15
+57,15,1,Supply-demand,Brian Brobbey,FWD,112,15
+58,15,2,Lookahead,Bart Verbruggen,GKP,127.4,15
+59,15,3,Greedy,Georginio Rutter,FWD,111.8,15
+60,15,4,Exact DP,Jack Hinshelwood,MID,149.5,15
+1,1,1,Supply-demand,Bruno Fernandes,MID,243.6,16
+2,1,2,Lookahead,Erling Haaland,FWD,224.7,16
+3,1,3,Exact DP,João Pedro,FWD,169.4,16
+4,1,4,Greedy,Bukayo Saka,MID,204.1,16
+5,2,4,Greedy,Bryan Mbeumo,MID,184.6,16
+6,2,3,Exact DP,Gabriel Magalhães,DEF,182.8,16
+7,2,2,Lookahead,Iliman Ndiaye,MID,178.5,16
+8,2,1,Supply-demand,Morgan Gibbs-White,MID,173.3,16
+9,3,1,Supply-demand,Virgil van Dijk,DEF,172.6,16
+10,3,2,Lookahead,Nico O'Reilly,DEF,169.7,16
+11,3,3,Exact DP,Igor Thiago,FWD,162.3,16
+12,3,4,Greedy,Enzo Fernández,MID,171.7,16
+13,4,4,Greedy,Cole Palmer,MID,170.2,16
+14,4,3,Exact DP,Ollie Watkins,FWD,152.7,16
+15,4,2,Lookahead,Dominik Szoboszlai,MID,170,16
+16,4,1,Supply-demand,David Raya,GKP,144,16
+17,5,1,Supply-demand,Malick Thiaw,DEF,160.5,16
+18,5,2,Lookahead,Dominic Calvert-Lewin,FWD,150.6,16
+19,5,3,Exact DP,Mats Wieffer,DEF,151.9,16
+20,5,4,Greedy,Florian Wirtz,MID,165,16
+21,6,4,Greedy,Jan Paul van Hecke,DEF,149.4,16
+22,6,3,Exact DP,Ian Maatsen,DEF,146.9,16
+23,6,2,Lookahead,Kai Havertz,FWD,146.2,16
+24,6,1,Supply-demand,Alisson Becker,GKP,141.8,16
+25,7,1,Supply-demand,Marcus Tavernier,MID,163.6,16
+26,7,2,Lookahead,Marc Guéhi,DEF,146.8,16
+27,7,3,Exact DP,James Tarkowski,DEF,141.4,16
+28,7,4,Greedy,Milos Kerkez,DEF,140.9,16
+29,8,4,Greedy,Pedro Porro,DEF,140.4,16
+30,8,3,Exact DP,Jérémy Doku,MID,161.8,16
+31,8,2,Lookahead,Declan Rice,MID,158.1,16
+32,8,1,Supply-demand,Adrien Truffert,DEF,134.8,16
+33,9,1,Supply-demand,Dango Ouattara,MID,156.4,16
+34,9,2,Lookahead,Gianluigi Donnarumma,GKP,135.1,16
+35,9,3,Exact DP,Senne Lammens,GKP,134,16
+36,9,4,Greedy,Jaydee Canvot,DEF,133.4,16
+37,10,4,Greedy,Matheus Nunes,DEF,133.3,16
+38,10,3,Exact DP,Riccardo Calafiori,DEF,132.7,16
+39,10,2,Lookahead,Antoine Semenyo,MID,155.7,16
+40,10,1,Supply-demand,Neco Williams,DEF,132.2,16
+41,11,1,Supply-demand,Alexander Isak,FWD,131.7,16
+42,11,2,Lookahead,Enzo Le Fée,MID,155.6,16
+43,11,3,Exact DP,Robert Sánchez,GKP,129.2,16
+44,11,4,Greedy,Caoimhín Kelleher,GKP,129,16
+45,12,4,Greedy,Antonín Kinsky,GKP,127.8,16
+46,12,3,Exact DP,Kevin Schade,MID,155.5,16
+47,12,2,Lookahead,Nathan Collins,DEF,132,16
+48,12,1,Supply-demand,William Osula,FWD,125.9,16
+49,13,1,Supply-demand,Thierno Barry,FWD,114.8,16
+50,13,2,Lookahead,Chris Richards,DEF,129.5,16
+51,13,3,Exact DP,Emiliano Buendía,MID,152.6,16
+52,13,4,Greedy,Nick Woltemade,FWD,113.9,16
+53,14,4,Greedy,Brian Brobbey,FWD,112,16
+54,14,3,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,16
+55,14,2,Lookahead,Josko Gvardiol,DEF,128.7,16
+56,14,1,Supply-demand,Jurriën Timber,DEF,123,16
+57,15,1,Supply-demand,Rayan,MID,150.8,16
+58,15,2,Lookahead,Bart Verbruggen,GKP,127.4,16
+59,15,3,Exact DP,Jack Hinshelwood,MID,149.5,16
+60,15,4,Greedy,Georginio Rutter,FWD,111.8,16
+1,1,1,Supply-demand,Bruno Fernandes,MID,243.6,17
+2,1,2,Exact DP,Erling Haaland,FWD,224.7,17
+3,1,3,Greedy,Bukayo Saka,MID,204.1,17
+4,1,4,Lookahead,Gabriel Magalhães,DEF,182.8,17
+5,2,4,Lookahead,Bryan Mbeumo,MID,184.6,17
+6,2,3,Greedy,Iliman Ndiaye,MID,178.5,17
+7,2,2,Exact DP,João Pedro,FWD,169.4,17
+8,2,1,Supply-demand,Morgan Gibbs-White,MID,173.3,17
+9,3,1,Supply-demand,Virgil van Dijk,DEF,172.6,17
+10,3,2,Exact DP,Nico O'Reilly,DEF,169.7,17
+11,3,3,Greedy,Enzo Fernández,MID,171.7,17
+12,3,4,Lookahead,Cole Palmer,MID,170.2,17
+13,4,4,Lookahead,Dominik Szoboszlai,MID,170,17
+14,4,3,Greedy,Florian Wirtz,MID,165,17
+15,4,2,Exact DP,Igor Thiago,FWD,162.3,17
+16,4,1,Supply-demand,David Raya,GKP,144,17
+17,5,1,Supply-demand,Ollie Watkins,FWD,152.7,17
+18,5,2,Exact DP,Malick Thiaw,DEF,160.5,17
+19,5,3,Greedy,Marcus Tavernier,MID,163.6,17
+20,5,4,Lookahead,Dominic Calvert-Lewin,FWD,150.6,17
+21,6,4,Lookahead,Mats Wieffer,DEF,151.9,17
+22,6,3,Greedy,Jan Paul van Hecke,DEF,149.4,17
+23,6,2,Exact DP,Ian Maatsen,DEF,146.9,17
+24,6,1,Supply-demand,Alisson Becker,GKP,141.8,17
+25,7,1,Supply-demand,Kai Havertz,FWD,146.2,17
+26,7,2,Exact DP,Marc Guéhi,DEF,146.8,17
+27,7,3,Greedy,James Tarkowski,DEF,141.4,17
+28,7,4,Lookahead,Milos Kerkez,DEF,140.9,17
+29,8,4,Lookahead,Alexander Isak,FWD,131.7,17
+30,8,3,Greedy,Pedro Porro,DEF,140.4,17
+31,8,2,Exact DP,Jérémy Doku,MID,161.8,17
+32,8,1,Supply-demand,William Osula,FWD,125.9,17
+33,9,1,Supply-demand,Declan Rice,MID,158.1,17
+34,9,2,Exact DP,Gianluigi Donnarumma,GKP,135.1,17
+35,9,3,Greedy,Adrien Truffert,DEF,134.8,17
+36,9,4,Lookahead,Dango Ouattara,MID,156.4,17
+37,10,4,Lookahead,Senne Lammens,GKP,134,17
+38,10,3,Greedy,Jaydee Canvot,DEF,133.4,17
+39,10,2,Exact DP,Matheus Nunes,DEF,133.3,17
+40,10,1,Supply-demand,Riccardo Calafiori,DEF,132.7,17
+41,11,1,Supply-demand,Neco Williams,DEF,132.2,17
+42,11,2,Exact DP,Antoine Semenyo,MID,155.7,17
+43,11,3,Greedy,Robert Sánchez,GKP,129.2,17
+44,11,4,Lookahead,Nathan Collins,DEF,132,17
+45,12,4,Lookahead,Thierno Barry,FWD,114.8,17
+46,12,3,Greedy,Caoimhín Kelleher,GKP,129,17
+47,12,2,Exact DP,Enzo Le Fée,MID,155.6,17
+48,12,1,Supply-demand,Chris Richards,DEF,129.5,17
+49,13,1,Supply-demand,Kevin Schade,MID,155.5,17
+50,13,2,Exact DP,Emiliano Buendía,MID,152.6,17
+51,13,3,Greedy,Nick Woltemade,FWD,113.9,17
+52,13,4,Lookahead,Josko Gvardiol,DEF,128.7,17
+53,14,4,Lookahead,Kiernan Dewsbury-Hall,MID,152.4,17
+54,14,3,Greedy,Brian Brobbey,FWD,112,17
+55,14,2,Exact DP,Rayan,MID,150.8,17
+56,14,1,Supply-demand,Jurriën Timber,DEF,123,17
+57,15,1,Supply-demand,Jack Hinshelwood,MID,149.5,17
+58,15,2,Exact DP,Antonín Kinsky,GKP,127.8,17
+59,15,3,Greedy,Georginio Rutter,FWD,111.8,17
+60,15,4,Lookahead,Bart Verbruggen,GKP,127.4,17
+1,1,1,Supply-demand,Bruno Fernandes,MID,243.6,18
+2,1,2,Exact DP,Erling Haaland,FWD,224.7,18
+3,1,3,Lookahead,Bukayo Saka,MID,204.1,18
+4,1,4,Greedy,Bryan Mbeumo,MID,184.6,18
+5,2,4,Greedy,Gabriel Magalhães,DEF,182.8,18
+6,2,3,Lookahead,João Pedro,FWD,169.4,18
+7,2,2,Exact DP,Igor Thiago,FWD,162.3,18
+8,2,1,Supply-demand,David Raya,GKP,144,18
+9,3,1,Supply-demand,Virgil van Dijk,DEF,172.6,18
+10,3,2,Exact DP,Nico O'Reilly,DEF,169.7,18
+11,3,3,Lookahead,Iliman Ndiaye,MID,178.5,18
+12,3,4,Greedy,Morgan Gibbs-White,MID,173.3,18
+13,4,4,Greedy,Enzo Fernández,MID,171.7,18
+14,4,3,Lookahead,Malick Thiaw,DEF,160.5,18
+15,4,2,Exact DP,Ollie Watkins,FWD,152.7,18
+16,4,1,Supply-demand,Mats Wieffer,DEF,151.9,18
+17,5,1,Supply-demand,Cole Palmer,MID,170.2,18
+18,5,2,Exact DP,Jan Paul van Hecke,DEF,149.4,18
+19,5,3,Lookahead,Dominik Szoboszlai,MID,170,18
+20,5,4,Greedy,Florian Wirtz,MID,165,18
+21,6,4,Greedy,Marcus Tavernier,MID,163.6,18
+22,6,3,Lookahead,Dominic Calvert-Lewin,FWD,150.6,18
+23,6,2,Exact DP,Ian Maatsen,DEF,146.9,18
+24,6,1,Supply-demand,Alisson Becker,GKP,141.8,18
+25,7,1,Supply-demand,Kai Havertz,FWD,146.2,18
+26,7,2,Exact DP,Marc Guéhi,DEF,146.8,18
+27,7,3,Lookahead,Alexander Isak,FWD,131.7,18
+28,7,4,Greedy,James Tarkowski,DEF,141.4,18
+29,8,4,Greedy,Milos Kerkez,DEF,140.9,18
+30,8,3,Lookahead,Pedro Porro,DEF,140.4,18
+31,8,2,Exact DP,Jérémy Doku,MID,161.8,18
+32,8,1,Supply-demand,Adrien Truffert,DEF,134.8,18
+33,9,1,Supply-demand,Declan Rice,MID,158.1,18
+34,9,2,Exact DP,Gianluigi Donnarumma,GKP,135.1,18
+35,9,3,Lookahead,Senne Lammens,GKP,134,18
+36,9,4,Greedy,Jaydee Canvot,DEF,133.4,18
+37,10,4,Greedy,Matheus Nunes,DEF,133.3,18
+38,10,3,Lookahead,Dango Ouattara,MID,156.4,18
+39,10,2,Exact DP,Riccardo Calafiori,DEF,132.7,18
+40,10,1,Supply-demand,William Osula,FWD,125.9,18
+41,11,1,Supply-demand,Antoine Semenyo,MID,155.7,18
+42,11,2,Exact DP,Robert Sánchez,GKP,129.2,18
+43,11,3,Lookahead,Neco Williams,DEF,132.2,18
+44,11,4,Greedy,Caoimhín Kelleher,GKP,129,18
+45,12,4,Greedy,Antonín Kinsky,GKP,127.8,18
+46,12,3,Lookahead,Nathan Collins,DEF,132,18
+47,12,2,Exact DP,Enzo Le Fée,MID,155.6,18
+48,12,1,Supply-demand,Chris Richards,DEF,129.5,18
+49,13,1,Supply-demand,Kevin Schade,MID,155.5,18
+50,13,2,Exact DP,Emiliano Buendía,MID,152.6,18
+51,13,3,Lookahead,Josko Gvardiol,DEF,128.7,18
+52,13,4,Greedy,Thierno Barry,FWD,114.8,18
+53,14,4,Greedy,Nick Woltemade,FWD,113.9,18
+54,14,3,Lookahead,Kiernan Dewsbury-Hall,MID,152.4,18
+55,14,2,Exact DP,Rayan,MID,150.8,18
+56,14,1,Supply-demand,Jurriën Timber,DEF,123,18
+57,15,1,Supply-demand,Brian Brobbey,FWD,112,18
+58,15,2,Exact DP,Jack Hinshelwood,MID,149.5,18
+59,15,3,Lookahead,Bart Verbruggen,GKP,127.4,18
+60,15,4,Greedy,Georginio Rutter,FWD,111.8,18
+1,1,1,Exact DP,Erling Haaland,FWD,224.7,19
+2,1,2,Greedy,Bruno Fernandes,MID,243.6,19
+3,1,3,Lookahead,Bukayo Saka,MID,204.1,19
+4,1,4,Supply-demand,David Raya,GKP,144,19
+5,2,4,Supply-demand,Gabriel Magalhães,DEF,182.8,19
+6,2,3,Lookahead,Bryan Mbeumo,MID,184.6,19
+7,2,2,Greedy,Iliman Ndiaye,MID,178.5,19
+8,2,1,Exact DP,João Pedro,FWD,169.4,19
+9,3,1,Exact DP,Igor Thiago,FWD,162.3,19
+10,3,2,Greedy,Morgan Gibbs-White,MID,173.3,19
+11,3,3,Lookahead,Virgil van Dijk,DEF,172.6,19
+12,3,4,Supply-demand,Alisson Becker,GKP,141.8,19
+13,4,4,Supply-demand,Nico O'Reilly,DEF,169.7,19
+14,4,3,Lookahead,Enzo Fernández,MID,171.7,19
+15,4,2,Greedy,Cole Palmer,MID,170.2,19
+16,4,1,Exact DP,Malick Thiaw,DEF,160.5,19
+17,5,1,Exact DP,Mats Wieffer,DEF,151.9,19
+18,5,2,Greedy,Dominik Szoboszlai,MID,170,19
+19,5,3,Lookahead,Jan Paul van Hecke,DEF,149.4,19
+20,5,4,Supply-demand,Ian Maatsen,DEF,146.9,19
+21,6,4,Supply-demand,Ollie Watkins,FWD,152.7,19
+22,6,3,Lookahead,Dominic Calvert-Lewin,FWD,150.6,19
+23,6,2,Greedy,Marc Guéhi,DEF,146.8,19
+24,6,1,Exact DP,James Tarkowski,DEF,141.4,19
+25,7,1,Exact DP,Florian Wirtz,MID,165,19
+26,7,2,Greedy,Kai Havertz,FWD,146.2,19
+27,7,3,Lookahead,Marcus Tavernier,MID,163.6,19
+28,7,4,Supply-demand,Milos Kerkez,DEF,140.9,19
+29,8,4,Supply-demand,Jérémy Doku,MID,161.8,19
+30,8,3,Lookahead,Alexander Isak,FWD,131.7,19
+31,8,2,Greedy,Pedro Porro,DEF,140.4,19
+32,8,1,Exact DP,Gianluigi Donnarumma,GKP,135.1,19
+33,9,1,Exact DP,Declan Rice,MID,158.1,19
+34,9,2,Greedy,Adrien Truffert,DEF,134.8,19
+35,9,3,Lookahead,William Osula,FWD,125.9,19
+36,9,4,Supply-demand,Jaydee Canvot,DEF,133.4,19
+37,10,4,Supply-demand,Dango Ouattara,MID,156.4,19
+38,10,3,Lookahead,Senne Lammens,GKP,134,19
+39,10,2,Greedy,Matheus Nunes,DEF,133.3,19
+40,10,1,Exact DP,Riccardo Calafiori,DEF,132.7,19
+41,11,1,Exact DP,Antoine Semenyo,MID,155.7,19
+42,11,2,Greedy,Neco Williams,DEF,132.2,19
+43,11,3,Lookahead,Enzo Le Fée,MID,155.6,19
+44,11,4,Supply-demand,Kevin Schade,MID,155.5,19
+45,12,4,Supply-demand,Emiliano Buendía,MID,152.6,19
+46,12,3,Lookahead,Nathan Collins,DEF,132,19
+47,12,2,Greedy,Robert Sánchez,GKP,129.2,19
+48,12,1,Exact DP,Caoimhín Kelleher,GKP,129,19
+49,13,1,Exact DP,Chris Richards,DEF,129.5,19
+50,13,2,Greedy,Antonín Kinsky,GKP,127.8,19
+51,13,3,Lookahead,Bart Verbruggen,GKP,127.4,19
+52,13,4,Supply-demand,Kiernan Dewsbury-Hall,MID,152.4,19
+53,14,4,Supply-demand,Thierno Barry,FWD,114.8,19
+54,14,3,Lookahead,Josko Gvardiol,DEF,128.7,19
+55,14,2,Greedy,Nick Woltemade,FWD,113.9,19
+56,14,1,Exact DP,Rayan,MID,150.8,19
+57,15,1,Exact DP,Jack Hinshelwood,MID,149.5,19
+58,15,2,Greedy,Brian Brobbey,FWD,112,19
+59,15,3,Lookahead,Jurriën Timber,DEF,123,19
+60,15,4,Supply-demand,Georginio Rutter,FWD,111.8,19
+1,1,1,Exact DP,Erling Haaland,FWD,224.7,20
+2,1,2,Greedy,Bruno Fernandes,MID,243.6,20
+3,1,3,Supply-demand,Bukayo Saka,MID,204.1,20
+4,1,4,Lookahead,Gabriel Magalhães,DEF,182.8,20
+5,2,4,Lookahead,Bryan Mbeumo,MID,184.6,20
+6,2,3,Supply-demand,Virgil van Dijk,DEF,172.6,20
+7,2,2,Greedy,Iliman Ndiaye,MID,178.5,20
+8,2,1,Exact DP,João Pedro,FWD,169.4,20
+9,3,1,Exact DP,Igor Thiago,FWD,162.3,20
+10,3,2,Greedy,Morgan Gibbs-White,MID,173.3,20
+11,3,3,Supply-demand,Nico O'Reilly,DEF,169.7,20
+12,3,4,Lookahead,Enzo Fernández,MID,171.7,20
+13,4,4,Lookahead,Ollie Watkins,FWD,152.7,20
+14,4,3,Supply-demand,Cole Palmer,MID,170.2,20
+15,4,2,Greedy,Dominik Szoboszlai,MID,170,20
+16,4,1,Exact DP,Malick Thiaw,DEF,160.5,20
+17,5,1,Exact DP,Mats Wieffer,DEF,151.9,20
+18,5,2,Greedy,Florian Wirtz,MID,165,20
+19,5,3,Supply-demand,Marcus Tavernier,MID,163.6,20
+20,5,4,Lookahead,Dominic Calvert-Lewin,FWD,150.6,20
+21,6,4,Lookahead,Kai Havertz,FWD,146.2,20
+22,6,3,Supply-demand,Jérémy Doku,MID,161.8,20
+23,6,2,Greedy,Jan Paul van Hecke,DEF,149.4,20
+24,6,1,Exact DP,Ian Maatsen,DEF,146.9,20
+25,7,1,Exact DP,Marc Guéhi,DEF,146.8,20
+26,7,2,Greedy,David Raya,GKP,144,20
+27,7,3,Supply-demand,Declan Rice,MID,158.1,20
+28,7,4,Lookahead,Alisson Becker,GKP,141.8,20
+29,8,4,Lookahead,James Tarkowski,DEF,141.4,20
+30,8,3,Supply-demand,Milos Kerkez,DEF,140.9,20
+31,8,2,Greedy,Pedro Porro,DEF,140.4,20
+32,8,1,Exact DP,Gianluigi Donnarumma,GKP,135.1,20
+33,9,1,Exact DP,Senne Lammens,GKP,134,20
+34,9,2,Greedy,Adrien Truffert,DEF,134.8,20
+35,9,3,Supply-demand,Robert Sánchez,GKP,129.2,20
+36,9,4,Lookahead,Jaydee Canvot,DEF,133.4,20
+37,10,4,Lookahead,Matheus Nunes,DEF,133.3,20
+38,10,3,Supply-demand,Alexander Isak,FWD,131.7,20
+39,10,2,Greedy,Riccardo Calafiori,DEF,132.7,20
+40,10,1,Exact DP,Neco Williams,DEF,132.2,20
+41,11,1,Exact DP,Dango Ouattara,MID,156.4,20
+42,11,2,Greedy,Nathan Collins,DEF,132,20
+43,11,3,Supply-demand,Caoimhín Kelleher,GKP,129,20
+44,11,4,Lookahead,Antoine Semenyo,MID,155.7,20
+45,12,4,Lookahead,Enzo Le Fée,MID,155.6,20
+46,12,3,Supply-demand,William Osula,FWD,125.9,20
+47,12,2,Greedy,Antonín Kinsky,GKP,127.8,20
+48,12,1,Exact DP,Kevin Schade,MID,155.5,20
+49,13,1,Exact DP,Emiliano Buendía,MID,152.6,20
+50,13,2,Greedy,Thierno Barry,FWD,114.8,20
+51,13,3,Supply-demand,Chris Richards,DEF,129.5,20
+52,13,4,Lookahead,Josko Gvardiol,DEF,128.7,20
+53,14,4,Lookahead,Kiernan Dewsbury-Hall,MID,152.4,20
+54,14,3,Supply-demand,Nick Woltemade,FWD,113.9,20
+55,14,2,Greedy,Brian Brobbey,FWD,112,20
+56,14,1,Exact DP,Rayan,MID,150.8,20
+57,15,1,Exact DP,Jack Hinshelwood,MID,149.5,20
+58,15,2,Greedy,Georginio Rutter,FWD,111.8,20
+59,15,3,Supply-demand,Jurriën Timber,DEF,123,20
+60,15,4,Lookahead,Bart Verbruggen,GKP,127.4,20
+1,1,1,Exact DP,Erling Haaland,FWD,224.7,21
+2,1,2,Lookahead,Bruno Fernandes,MID,243.6,21
+3,1,3,Greedy,Bukayo Saka,MID,204.1,21
+4,1,4,Supply-demand,David Raya,GKP,144,21
+5,2,4,Supply-demand,Gabriel Magalhães,DEF,182.8,21
+6,2,3,Greedy,Bryan Mbeumo,MID,184.6,21
+7,2,2,Lookahead,Iliman Ndiaye,MID,178.5,21
+8,2,1,Exact DP,João Pedro,FWD,169.4,21
+9,3,1,Exact DP,Igor Thiago,FWD,162.3,21
+10,3,2,Lookahead,Morgan Gibbs-White,MID,173.3,21
+11,3,3,Greedy,Virgil van Dijk,DEF,172.6,21
+12,3,4,Supply-demand,Alisson Becker,GKP,141.8,21
+13,4,4,Supply-demand,Nico O'Reilly,DEF,169.7,21
+14,4,3,Greedy,Enzo Fernández,MID,171.7,21
+15,4,2,Lookahead,Malick Thiaw,DEF,160.5,21
+16,4,1,Exact DP,Mats Wieffer,DEF,151.9,21
+17,5,1,Exact DP,Jan Paul van Hecke,DEF,149.4,21
+18,5,2,Lookahead,Ollie Watkins,FWD,152.7,21
+19,5,3,Greedy,Cole Palmer,MID,170.2,21
+20,5,4,Supply-demand,Ian Maatsen,DEF,146.9,21
+21,6,4,Supply-demand,Dominic Calvert-Lewin,FWD,150.6,21
+22,6,3,Greedy,Dominik Szoboszlai,MID,170,21
+23,6,2,Lookahead,Kai Havertz,FWD,146.2,21
+24,6,1,Exact DP,Marc Guéhi,DEF,146.8,21
+25,7,1,Exact DP,Florian Wirtz,MID,165,21
+26,7,2,Lookahead,James Tarkowski,DEF,141.4,21
+27,7,3,Greedy,Milos Kerkez,DEF,140.9,21
+28,7,4,Supply-demand,Alexander Isak,FWD,131.7,21
+29,8,4,Supply-demand,Marcus Tavernier,MID,163.6,21
+30,8,3,Greedy,Pedro Porro,DEF,140.4,21
+31,8,2,Lookahead,Jérémy Doku,MID,161.8,21
+32,8,1,Exact DP,Gianluigi Donnarumma,GKP,135.1,21
+33,9,1,Exact DP,Adrien Truffert,DEF,134.8,21
+34,9,2,Lookahead,William Osula,FWD,125.9,21
+35,9,3,Greedy,Senne Lammens,GKP,134,21
+36,9,4,Supply-demand,Thierno Barry,FWD,114.8,21
+37,10,4,Supply-demand,Declan Rice,MID,158.1,21
+38,10,3,Greedy,Jaydee Canvot,DEF,133.4,21
+39,10,2,Lookahead,Dango Ouattara,MID,156.4,21
+40,10,1,Exact DP,Robert Sánchez,GKP,129.2,21
+41,11,1,Exact DP,Matheus Nunes,DEF,133.3,21
+42,11,2,Lookahead,Riccardo Calafiori,DEF,132.7,21
+43,11,3,Greedy,Neco Williams,DEF,132.2,21
+44,11,4,Supply-demand,Nathan Collins,DEF,132,21
+45,12,4,Supply-demand,Chris Richards,DEF,129.5,21
+46,12,3,Greedy,Caoimhín Kelleher,GKP,129,21
+47,12,2,Lookahead,Antonín Kinsky,GKP,127.8,21
+48,12,1,Exact DP,Antoine Semenyo,MID,155.7,21
+49,13,1,Exact DP,Enzo Le Fée,MID,155.6,21
+50,13,2,Lookahead,Bart Verbruggen,GKP,127.4,21
+51,13,3,Greedy,Nick Woltemade,FWD,113.9,21
+52,13,4,Supply-demand,Kevin Schade,MID,155.5,21
+53,14,4,Supply-demand,Emiliano Buendía,MID,152.6,21
+54,14,3,Greedy,Brian Brobbey,FWD,112,21
+55,14,2,Lookahead,Josko Gvardiol,DEF,128.7,21
+56,14,1,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,21
+57,15,1,Exact DP,Rayan,MID,150.8,21
+58,15,2,Lookahead,Jurriën Timber,DEF,123,21
+59,15,3,Greedy,Georginio Rutter,FWD,111.8,21
+60,15,4,Supply-demand,Jack Hinshelwood,MID,149.5,21
+1,1,1,Exact DP,Erling Haaland,FWD,224.7,22
+2,1,2,Lookahead,Bruno Fernandes,MID,243.6,22
+3,1,3,Supply-demand,Bukayo Saka,MID,204.1,22
+4,1,4,Greedy,Bryan Mbeumo,MID,184.6,22
+5,2,4,Greedy,Gabriel Magalhães,DEF,182.8,22
+6,2,3,Supply-demand,Virgil van Dijk,DEF,172.6,22
+7,2,2,Lookahead,Iliman Ndiaye,MID,178.5,22
+8,2,1,Exact DP,João Pedro,FWD,169.4,22
+9,3,1,Exact DP,Igor Thiago,FWD,162.3,22
+10,3,2,Lookahead,Nico O'Reilly,DEF,169.7,22
+11,3,3,Supply-demand,Morgan Gibbs-White,MID,173.3,22
+12,3,4,Greedy,Enzo Fernández,MID,171.7,22
+13,4,4,Greedy,Cole Palmer,MID,170.2,22
+14,4,3,Supply-demand,Dominik Szoboszlai,MID,170,22
+15,4,2,Lookahead,Florian Wirtz,MID,165,22
+16,4,1,Exact DP,Malick Thiaw,DEF,160.5,22
+17,5,1,Exact DP,Mats Wieffer,DEF,151.9,22
+18,5,2,Lookahead,Marcus Tavernier,MID,163.6,22
+19,5,3,Supply-demand,Jérémy Doku,MID,161.8,22
+20,5,4,Greedy,Declan Rice,MID,158.1,22
+21,6,4,Greedy,Dango Ouattara,MID,156.4,22
+22,6,3,Supply-demand,Ollie Watkins,FWD,152.7,22
+23,6,2,Lookahead,Dominic Calvert-Lewin,FWD,150.6,22
+24,6,1,Exact DP,David Raya,GKP,144,22
+25,7,1,Exact DP,Jan Paul van Hecke,DEF,149.4,22
+26,7,2,Lookahead,Kai Havertz,FWD,146.2,22
+27,7,3,Supply-demand,Ian Maatsen,DEF,146.9,22
+28,7,4,Greedy,Marc Guéhi,DEF,146.8,22
+29,8,4,Greedy,Alisson Becker,GKP,141.8,22
+30,8,3,Supply-demand,Antoine Semenyo,MID,155.7,22
+31,8,2,Lookahead,James Tarkowski,DEF,141.4,22
+32,8,1,Exact DP,Milos Kerkez,DEF,140.9,22
+33,9,1,Exact DP,Pedro Porro,DEF,140.4,22
+34,9,2,Lookahead,Alexander Isak,FWD,131.7,22
+35,9,3,Supply-demand,Adrien Truffert,DEF,134.8,22
+36,9,4,Greedy,Gianluigi Donnarumma,GKP,135.1,22
+37,10,4,Greedy,Jaydee Canvot,DEF,133.4,22
+38,10,3,Supply-demand,Senne Lammens,GKP,134,22
+39,10,2,Lookahead,Matheus Nunes,DEF,133.3,22
+40,10,1,Exact DP,Enzo Le Fée,MID,155.6,22
+41,11,1,Exact DP,Kevin Schade,MID,155.5,22
+42,11,2,Lookahead,Riccardo Calafiori,DEF,132.7,22
+43,11,3,Supply-demand,Robert Sánchez,GKP,129.2,22
+44,11,4,Greedy,Neco Williams,DEF,132.2,22
+45,12,4,Greedy,Nathan Collins,DEF,132,22
+46,12,3,Supply-demand,Chris Richards,DEF,129.5,22
+47,12,2,Lookahead,Emiliano Buendía,MID,152.6,22
+48,12,1,Exact DP,Caoimhín Kelleher,GKP,129,22
+49,13,1,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,22
+50,13,2,Lookahead,Josko Gvardiol,DEF,128.7,22
+51,13,3,Supply-demand,William Osula,FWD,125.9,22
+52,13,4,Greedy,Thierno Barry,FWD,114.8,22
+53,14,4,Greedy,Nick Woltemade,FWD,113.9,22
+54,14,3,Supply-demand,Jurriën Timber,DEF,123,22
+55,14,2,Lookahead,Antonín Kinsky,GKP,127.8,22
+56,14,1,Exact DP,Rayan,MID,150.8,22
+57,15,1,Exact DP,Jack Hinshelwood,MID,149.5,22
+58,15,2,Lookahead,Bart Verbruggen,GKP,127.4,22
+59,15,3,Supply-demand,Brian Brobbey,FWD,112,22
+60,15,4,Greedy,Georginio Rutter,FWD,111.8,22
+1,1,1,Exact DP,Erling Haaland,FWD,224.7,23
+2,1,2,Supply-demand,Bruno Fernandes,MID,243.6,23
+3,1,3,Greedy,Bukayo Saka,MID,204.1,23
+4,1,4,Lookahead,Gabriel Magalhães,DEF,182.8,23
+5,2,4,Lookahead,Bryan Mbeumo,MID,184.6,23
+6,2,3,Greedy,Iliman Ndiaye,MID,178.5,23
+7,2,2,Supply-demand,Virgil van Dijk,DEF,172.6,23
+8,2,1,Exact DP,João Pedro,FWD,169.4,23
+9,3,1,Exact DP,Igor Thiago,FWD,162.3,23
+10,3,2,Supply-demand,Nico O'Reilly,DEF,169.7,23
+11,3,3,Greedy,Morgan Gibbs-White,MID,173.3,23
+12,3,4,Lookahead,Malick Thiaw,DEF,160.5,23
+13,4,4,Lookahead,Enzo Fernández,MID,171.7,23
+14,4,3,Greedy,Cole Palmer,MID,170.2,23
+15,4,2,Supply-demand,Dominik Szoboszlai,MID,170,23
+16,4,1,Exact DP,Mats Wieffer,DEF,151.9,23
+17,5,1,Exact DP,Jan Paul van Hecke,DEF,149.4,23
+18,5,2,Supply-demand,Florian Wirtz,MID,165,23
+19,5,3,Greedy,Marcus Tavernier,MID,163.6,23
+20,5,4,Lookahead,Ollie Watkins,FWD,152.7,23
+21,6,4,Lookahead,Dominic Calvert-Lewin,FWD,150.6,23
+22,6,3,Greedy,Ian Maatsen,DEF,146.9,23
+23,6,2,Supply-demand,Jérémy Doku,MID,161.8,23
+24,6,1,Exact DP,David Raya,GKP,144,23
+25,7,1,Exact DP,Marc Guéhi,DEF,146.8,23
+26,7,2,Supply-demand,Kai Havertz,FWD,146.2,23
+27,7,3,Greedy,Alisson Becker,GKP,141.8,23
+28,7,4,Lookahead,James Tarkowski,DEF,141.4,23
+29,8,4,Lookahead,Alexander Isak,FWD,131.7,23
+30,8,3,Greedy,Milos Kerkez,DEF,140.9,23
+31,8,2,Supply-demand,Declan Rice,MID,158.1,23
+32,8,1,Exact DP,Gianluigi Donnarumma,GKP,135.1,23
+33,9,1,Exact DP,Pedro Porro,DEF,140.4,23
+34,9,2,Supply-demand,Senne Lammens,GKP,134,23
+35,9,3,Greedy,Adrien Truffert,DEF,134.8,23
+36,9,4,Lookahead,Jaydee Canvot,DEF,133.4,23
+37,10,4,Lookahead,Matheus Nunes,DEF,133.3,23
+38,10,3,Greedy,Riccardo Calafiori,DEF,132.7,23
+39,10,2,Supply-demand,Robert Sánchez,GKP,129.2,23
+40,10,1,Exact DP,Neco Williams,DEF,132.2,23
+41,11,1,Exact DP,Dango Ouattara,MID,156.4,23
+42,11,2,Supply-demand,William Osula,FWD,125.9,23
+43,11,3,Greedy,Nathan Collins,DEF,132,23
+44,11,4,Lookahead,Antoine Semenyo,MID,155.7,23
+45,12,4,Lookahead,Enzo Le Fée,MID,155.6,23
+46,12,3,Greedy,Caoimhín Kelleher,GKP,129,23
+47,12,2,Supply-demand,Chris Richards,DEF,129.5,23
+48,12,1,Exact DP,Kevin Schade,MID,155.5,23
+49,13,1,Exact DP,Emiliano Buendía,MID,152.6,23
+50,13,2,Supply-demand,Thierno Barry,FWD,114.8,23
+51,13,3,Greedy,Nick Woltemade,FWD,113.9,23
+52,13,4,Lookahead,Antonín Kinsky,GKP,127.8,23
+53,14,4,Lookahead,Kiernan Dewsbury-Hall,MID,152.4,23
+54,14,3,Greedy,Brian Brobbey,FWD,112,23
+55,14,2,Supply-demand,Josko Gvardiol,DEF,128.7,23
+56,14,1,Exact DP,Rayan,MID,150.8,23
+57,15,1,Exact DP,Jack Hinshelwood,MID,149.5,23
+58,15,2,Supply-demand,Jurriën Timber,DEF,123,23
+59,15,3,Greedy,Georginio Rutter,FWD,111.8,23
+60,15,4,Lookahead,Bart Verbruggen,GKP,127.4,23
+1,1,1,Exact DP,Erling Haaland,FWD,224.7,24
+2,1,2,Supply-demand,Bruno Fernandes,MID,243.6,24
+3,1,3,Lookahead,Bukayo Saka,MID,204.1,24
+4,1,4,Greedy,Bryan Mbeumo,MID,184.6,24
+5,2,4,Greedy,Gabriel Magalhães,DEF,182.8,24
+6,2,3,Lookahead,João Pedro,FWD,169.4,24
+7,2,2,Supply-demand,Virgil van Dijk,DEF,172.6,24
+8,2,1,Exact DP,Nico O'Reilly,DEF,169.7,24
+9,3,1,Exact DP,Igor Thiago,FWD,162.3,24
+10,3,2,Supply-demand,Iliman Ndiaye,MID,178.5,24
+11,3,3,Lookahead,Morgan Gibbs-White,MID,173.3,24
+12,3,4,Greedy,Enzo Fernández,MID,171.7,24
+13,4,4,Greedy,Cole Palmer,MID,170.2,24
+14,4,3,Lookahead,Ollie Watkins,FWD,152.7,24
+15,4,2,Supply-demand,Dominik Szoboszlai,MID,170,24
+16,4,1,Exact DP,Malick Thiaw,DEF,160.5,24
+17,5,1,Exact DP,Dominic Calvert-Lewin,FWD,150.6,24
+18,5,2,Supply-demand,Florian Wirtz,MID,165,24
+19,5,3,Lookahead,Mats Wieffer,DEF,151.9,24
+20,5,4,Greedy,Marcus Tavernier,MID,163.6,24
+21,6,4,Greedy,Jérémy Doku,MID,161.8,24
+22,6,3,Lookahead,Kai Havertz,FWD,146.2,24
+23,6,2,Supply-demand,Declan Rice,MID,158.1,24
+24,6,1,Exact DP,Jan Paul van Hecke,DEF,149.4,24
+25,7,1,Exact DP,Ian Maatsen,DEF,146.9,24
+26,7,2,Supply-demand,Marc Guéhi,DEF,146.8,24
+27,7,3,Lookahead,David Raya,GKP,144,24
+28,7,4,Greedy,Alisson Becker,GKP,141.8,24
+29,8,4,Greedy,James Tarkowski,DEF,141.4,24
+30,8,3,Lookahead,Gianluigi Donnarumma,GKP,135.1,24
+31,8,2,Supply-demand,Milos Kerkez,DEF,140.9,24
+32,8,1,Exact DP,Pedro Porro,DEF,140.4,24
+33,9,1,Exact DP,Dango Ouattara,MID,156.4,24
+34,9,2,Supply-demand,Senne Lammens,GKP,134,24
+35,9,3,Lookahead,Antoine Semenyo,MID,155.7,24
+36,9,4,Greedy,Adrien Truffert,DEF,134.8,24
+37,10,4,Greedy,Jaydee Canvot,DEF,133.4,24
+38,10,3,Lookahead,Enzo Le Fée,MID,155.6,24
+39,10,2,Supply-demand,Robert Sánchez,GKP,129.2,24
+40,10,1,Exact DP,Caoimhín Kelleher,GKP,129,24
+41,11,1,Exact DP,Kevin Schade,MID,155.5,24
+42,11,2,Supply-demand,Alexander Isak,FWD,131.7,24
+43,11,3,Lookahead,Matheus Nunes,DEF,133.3,24
+44,11,4,Greedy,Riccardo Calafiori,DEF,132.7,24
+45,12,4,Greedy,Antonín Kinsky,GKP,127.8,24
+46,12,3,Lookahead,Emiliano Buendía,MID,152.6,24
+47,12,2,Supply-demand,Neco Williams,DEF,132.2,24
+48,12,1,Exact DP,Bart Verbruggen,GKP,127.4,24
+49,13,1,Exact DP,Kiernan Dewsbury-Hall,MID,152.4,24
+50,13,2,Supply-demand,William Osula,FWD,125.9,24
+51,13,3,Lookahead,Nathan Collins,DEF,132,24
+52,13,4,Greedy,Thierno Barry,FWD,114.8,24
+53,14,4,Greedy,Nick Woltemade,FWD,113.9,24
+54,14,3,Lookahead,Chris Richards,DEF,129.5,24
+55,14,2,Supply-demand,Josko Gvardiol,DEF,128.7,24
+56,14,1,Exact DP,Rayan,MID,150.8,24
+57,15,1,Exact DP,Jack Hinshelwood,MID,149.5,24
+58,15,2,Supply-demand,Brian Brobbey,FWD,112,24
+59,15,3,Lookahead,Jurriën Timber,DEF,123,24
+60,15,4,Greedy,Georginio Rutter,FWD,111.8,24

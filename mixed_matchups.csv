@@ -1,0 +1,25 @@
+matchup,team_1_strategy,team_2_strategy,team_3_strategy,team_4_strategy,team_1_points,team_2_points,team_3_points,team_4_points,winner
+1,Greedy,Lookahead,Supply-demand,Exact DP,2229.2,2320.4,2216.7,2273.9,Lookahead
+2,Greedy,Lookahead,Exact DP,Supply-demand,2225.5,2305.8,2288.9,2220,Lookahead
+3,Greedy,Supply-demand,Lookahead,Exact DP,2223.5,2313.5,2243.2,2260,Supply-demand
+4,Greedy,Supply-demand,Exact DP,Lookahead,2241.8,2287.8,2263.1,2247.5,Supply-demand
+5,Greedy,Exact DP,Lookahead,Supply-demand,2225.7,2326.1,2263.1,2225.3,Exact DP
+6,Greedy,Exact DP,Supply-demand,Lookahead,2246.9,2318.7,2213.6,2261,Exact DP
+7,Lookahead,Greedy,Supply-demand,Exact DP,2298.8,2245.5,2220.1,2275.8,Lookahead
+8,Lookahead,Greedy,Exact DP,Supply-demand,2296,2242.1,2288.1,2214,Lookahead
+9,Lookahead,Supply-demand,Greedy,Exact DP,2298.4,2240.6,2216.2,2285,Lookahead
+10,Lookahead,Supply-demand,Exact DP,Greedy,2301.5,2275.8,2269.2,2193.7,Lookahead
+11,Lookahead,Exact DP,Greedy,Supply-demand,2294.7,2330.4,2204,2211.1,Exact DP
+12,Lookahead,Exact DP,Supply-demand,Greedy,2311.9,2336.3,2208.5,2183.5,Exact DP
+13,Supply-demand,Greedy,Lookahead,Exact DP,2276.7,2242.6,2242,2278.9,Exact DP
+14,Supply-demand,Greedy,Exact DP,Lookahead,2253.6,2253.2,2277.5,2255.9,Exact DP
+15,Supply-demand,Lookahead,Greedy,Exact DP,2260.2,2298.2,2199.4,2282.4,Lookahead
+16,Supply-demand,Lookahead,Exact DP,Greedy,2269,2308.6,2275.1,2187.5,Lookahead
+17,Supply-demand,Exact DP,Greedy,Lookahead,2280.6,2353,2178.2,2228.4,Exact DP
+18,Supply-demand,Exact DP,Lookahead,Greedy,2264.8,2319.8,2268.3,2187.3,Exact DP
+19,Exact DP,Greedy,Lookahead,Supply-demand,2315.6,2252.2,2254.9,2217.5,Exact DP
+20,Exact DP,Greedy,Supply-demand,Lookahead,2328.6,2230.1,2223.2,2258.3,Exact DP
+21,Exact DP,Lookahead,Greedy,Supply-demand,2316.4,2279.9,2220.8,2223.1,Exact DP
+22,Exact DP,Lookahead,Supply-demand,Greedy,2336.3,2292.8,2225.5,2185.6,Exact DP
+23,Exact DP,Supply-demand,Greedy,Lookahead,2321,2272.1,2185.5,2261.6,Exact DP
+24,Exact DP,Supply-demand,Lookahead,Greedy,2325.5,2269.2,2258.4,2187.1,Exact DP
